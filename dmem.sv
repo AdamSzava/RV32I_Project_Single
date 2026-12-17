@@ -1,4 +1,4 @@
-module dmem #(parameter WORDS = 6) (
+module dmem #(parameter WORDS = 10) (
     input logic clk,
     input logic [3:0] wen,
     input logic [31:0] addr, data_in,

@@ -17,7 +17,7 @@ module single_cycle_cpu_tb;
         #20;
         reset = 0;
 
-        repeat (300) @(posedge clk);
+        repeat (4000) @(posedge clk);
         #1;
 
         $display("Register 10 = %h", dut.reg_file1.mem[10]);

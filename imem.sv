@@ -1,4 +1,4 @@
-module imem #(parameter WORDS = 7) (
+module imem #(parameter WORDS = 10) (
 	input logic[31:0] addr_in,
 	output logic[31:0] inst
 );
