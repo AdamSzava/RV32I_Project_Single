@@ -40,38 +40,7 @@ The core omits `FENCE`, `ECALL` and `EBREAK`.
 | Sum of primes | `x11` | 6081 |
 | Largest prime | `x12` | 251 |
 
-The corresponding machine code is in `riscvtest.txt`. The program requires at least 524 bytes of data memory and reaches its terminal loop after 3,257 instructions.
-
-## Verification
-
-The top-level testbench (`single_cycle_cpu_tb.sv`) automatically
-checks the processor against a separate SystemVerilog model of
-the RV32I instruction set.
-
-For each executed instruction, the model calculates the expected
-result and compares it against the processor's actual behaviour,
-including:
-
-- The current and next program counter.
-- Register contents, destination registers, and write enables.
-- Memory addresses, stored values, and byte write enables.
-- Sign extension and zero extension of loaded data.
-- Handling of misaligned memory accesses.
-
-The testbench runs four sets of tests:
-
-1. Directed tests covering all 37 implemented instructions,
-   including arithmetic overflow, negative immediates, all
-   branch conditions, and byte and halfword accesses.
-2. 128 randomized arithmetic and logical test cases.
-3. 64 randomized load and store test cases.
-4. The Sieve of Eratosthenes program, checking the computed
-   prime numbers and final results in memory.
-
-The testbench also tracks which instructions and branch outcomes
-have been tested. If an incorrect result is detected, the simulation
-stops and reports the instruction address, machine code, actual
-value, and expected value.
+The corresponding machine code is in `riscvtest.txt`. The program requires at least 524 bytes of data memory and reaches its terminal loop after 3,257 instructions
 
 ## References
 
