@@ -26,6 +26,10 @@ A 32-bit single-cycle processor written in SystemVerilog. The core implements 37
 
 The core omits `FENCE`, `ECALL` and `EBREAK`.
 
+## Datapath
+
+[View the processor datapath diagram](Datapath_Figure.pdf).
+
 ## Demonstration program: Sieve of Eratosthenes
 
 `prime_sieve.S` finds all primes below 256 using the Sieve of Eratosthenes. It marks composite numbers in a byte array, stores the primes as halfwords and calculates their count and sum. The program exercises arithmetic, conditional branches, subroutine calls, and byte, halfword and word memory accesses using only RV32I instructions.
@@ -38,6 +42,13 @@ The core omits `FENCE`, `ECALL` and `EBREAK`.
 
 The corresponding machine code is in `riscvtest.txt`. The program requires at least 524 bytes of data memory and reaches its terminal loop after 3,257 instructions.
 
+## Limitations
+
+- Simulation-oriented single-cycle implementation.
+- No exception, trap or interrupt handling.
+- Misaligned data accesses suppress the corresponding write, rather than handle the issue.
+- Instruction and data accesses are expected to remain within
+  their respective memory ranges, this is not enforced.
 
 ## References
 
