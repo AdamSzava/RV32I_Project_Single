@@ -25,3 +25,8 @@ A 32-bit single-cycle processor written in SystemVerilog. The core implements 37
 | Stores | `SB` `SH` `SW` |
 
 The core omits `FENCE`, `ECALL` and `EBREAK`.
+
+## References
+
+- [RISC-V Unprivileged ISA — RV32I Base Integer Instruction Set](https://docs.riscv.org/reference/isa/unpriv/rv32.html)
+- Sarah L. Harris and David Harris, *Digital Design and Computer Architecture, RISC-V Edition*, Chapter 7.
