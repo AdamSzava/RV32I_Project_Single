@@ -26,6 +26,19 @@ A 32-bit single-cycle processor written in SystemVerilog. The core implements 37
 
 The core omits `FENCE`, `ECALL` and `EBREAK`.
 
+## Demonstration program: Sieve of Eratosthenes
+
+`prime_sieve.S` finds all primes below 256 using the Sieve of Eratosthenes. It marks composite numbers in a byte array, stores the primes as halfwords and calculates their count and sum. The program exercises arithmetic, conditional branches, subroutine calls, and byte, halfword and word memory accesses using only RV32I instructions.
+
+| Result | Register | Expected value |
+| --- | --- | ---: |
+| Prime count | `x10` | 54 |
+| Sum of primes | `x11` | 6081 |
+| Largest prime | `x12` | 251 |
+
+The corresponding machine code is in `prime_sieve.hex`. The program requires at least 524 bytes of data memory and reaches its terminal loop after 3,257 instructions.
+
+
 ## References
 
 - [RISC-V Unprivileged ISA — RV32I Base Integer Instruction Set](https://docs.riscv.org/reference/isa/unpriv/rv32.html)
