@@ -28,3 +28,8 @@ vsim_stacktrace.vstf
 # Operating system
 Thumbs.db
 .DS_Store
+
+# Generated simulation artifacts
+simulation/
+*.bak*
+msim_transcript
