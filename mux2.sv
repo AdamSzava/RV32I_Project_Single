@@ -1,7 +1,7 @@
-module mux2(
-	input logic[3:0] d0, d1,
+module mux2 #(parameter N = 32)(
+	input logic[N-1:0] d0, d1,
 	input logic s,
-	output logic[3:0] y
+	output logic[N-1:0] y
 );
 
 	assign y = s ? d1 : d0;

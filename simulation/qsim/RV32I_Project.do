@@ -17,3 +17,4 @@ vcd add -internal single_cycle_cpu_vlg_vec_tst/i1/*
 run -all
 
 quit -f
+

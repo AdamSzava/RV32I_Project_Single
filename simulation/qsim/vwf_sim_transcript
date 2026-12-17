@@ -26,7 +26,7 @@ Info: Running Quartus Prime EDA Netlist Writer
     Info: Altera and sold by Altera or its authorized distributors.  Please
     Info: refer to the Altera Software License Subscription Agreements 
     Info: on the Quartus Prime software download page.
-    Info: Processing started: Wed Dec 16 21:07:44 2026
+    Info: Processing started: Thu Dec 17 12:23:49 2026
 Info: Command: quartus_eda --gen_testbench --tool=modelsim_oem --format=verilog --write_settings_files=off RV32I_Project -c RV32I_Project --vector_source=C:/Users/Adam/Quartus/RV32I_Project/Waveform.vwf --testbench_file=C:/Users/Adam/Quartus/RV32I_Project/simulation/qsim/Waveform.vwf.vt
 Info (119006): Selected device 10M50DAF484C7G for design "RV32I_Project"
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
@@ -58,16 +58,16 @@ Info: Running Quartus Prime EDA Netlist Writer
     Info: Altera and sold by Altera or its authorized distributors.  Please
     Info: refer to the Altera Software License Subscription Agreements 
     Info: on the Quartus Prime software download page.
-    Info: Processing started: Wed Dec 16 21:07:45 2026
+    Info: Processing started: Thu Dec 17 12:23:50 2026
 Info: Command: quartus_eda --write_settings_files=off --simulation=on --functional=on --flatten_buses=off --tool=modelsim_oem --format=verilog --output_directory=C:/Users/Adam/Quartus/RV32I_Project/simulation/qsim/ RV32I_Project -c RV32I_Project
 Info (119006): Selected device 10M50DAF484C7G for design "RV32I_Project"
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (204019): Generated file RV32I_Project.vo in folder "C:/Users/Adam/Quartus/RV32I_Project/simulation/qsim//" for EDA simulation tool
 Info: Quartus Prime EDA Netlist Writer was successful. 0 errors, 1 warning
-    Info: Peak virtual memory: 4664 megabytes
-    Info: Processing ended: Wed Dec 16 21:07:46 2026
-    Info: Elapsed time: 00:00:01
-    Info: Total CPU time (on all processors): 00:00:00
+    Info: Peak virtual memory: 4657 megabytes
+    Info: Processing ended: Thu Dec 17 12:23:50 2026
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:01
 
 Completed successfully. 
 
@@ -94,7 +94,7 @@ Reading pref.tcl
 
 # Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
 
-# Start time: 21:07:47 on Dec 16,2026
+# Start time: 12:23:51 on Dec 17,2026
 # vlog -work work RV32I_Project.vo 
 # ** Note: (vlog-220) 'd:/qpl/questa_fse/win64/../modelsim.ini' is used as the ini file.
 
@@ -105,12 +105,12 @@ Reading pref.tcl
 # Top level modules:
 # 	single_cycle_cpu
 
-# End time: 21:07:47 on Dec 16,2026, Elapsed time: 0:00:00
+# End time: 12:23:51 on Dec 17,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 
 # Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
 
-# Start time: 21:07:47 on Dec 16,2026
+# Start time: 12:23:52 on Dec 17,2026
 # vlog -work work Waveform.vwf.vt 
 # ** Note: (vlog-220) 'd:/qpl/questa_fse/win64/../modelsim.ini' is used as the ini file.
 
@@ -121,13 +121,16 @@ Reading pref.tcl
 # Top level modules:
 # 	single_cycle_cpu_vlg_vec_tst
 
-# End time: 21:07:47 on Dec 16,2026, Elapsed time: 0:00:00
+# End time: 12:23:52 on Dec 17,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 
 # ** Note: (vsim-220) 'd:/qpl/questa_fse/win64/../modelsim.ini' is used as the ini file.
 # vsim -voptargs="+acc" -c -t 1ps -L fiftyfivenm_ver -L altera_ver -L altera_mf_ver -L 220model_ver -L sgate_ver -L altera_lnsim_ver work.single_cycle_cpu_vlg_vec_tst 
-# Start time: 21:07:47 on Dec 16,2026
-# ** Note: (vsim-8009) Loading existing optimized design _opt2
+# Start time: 12:23:52 on Dec 17,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-220) 'd:/qpl/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
 # //  Questa Altera Starter FPGA Edition-64
 # //  Version 2025.2 win64 May 31 2025
 # //
@@ -154,8 +157,8 @@ Reading pref.tcl
 # ** Note: $finish    : Waveform.vwf.vt(47)
 #    Time: 1 us  Iteration: 0  Instance: /single_cycle_cpu_vlg_vec_tst
 
-# End time: 21:07:47 on Dec 16,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
+# End time: 12:23:54 on Dec 17,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
 
 Completed successfully. 
 
@@ -167,7 +170,7 @@ Reading C:/Users/Adam/Quartus/RV32I_Project/simulation/qsim/RV32I_Project.msim.v
 
 Processing channel transitions... 
 
-Writing the resulting VWF to C:/Users/Adam/Quartus/RV32I_Project/simulation/qsim/RV32I_Project_20261216210747.sim.vwf
+Writing the resulting VWF to C:/Users/Adam/Quartus/RV32I_Project/simulation/qsim/RV32I_Project_20261217122354.sim.vwf
 
 Finished VCD to VWF conversion.
 

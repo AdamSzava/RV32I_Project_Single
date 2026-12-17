@@ -3,8 +3,11 @@
 module alu(
 	input logic[`AOW-1:0] alu_op, //8 bits is arbitrary right now
 	input logic[31:0] a, b,
-	output logic[31:0] result
+	output logic[31:0] result,
+	output logic zero_flag
 );
+	
+	assign zero_flag = (result == 32'b0);
 
 	always_comb
 		case(alu_op)
