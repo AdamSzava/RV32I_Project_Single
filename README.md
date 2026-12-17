@@ -25,14 +25,3 @@ A 32-bit single-cycle processor written in SystemVerilog. The core implements 37
 | Stores | `SB` `SH` `SW` |
 
 The core omits `FENCE`, `ECALL` and `EBREAK`.
-
-## Datapath
-
-- The [decoder](decoder.sv) extracts instruction fields and reconstructs immediates. The [control unit](control.sv) selects the ALU operation, memory access mode and writeback source.
-- [Branch logic](branch_logic.sv) uses the [ALU](alu.sv) zero flag after subtraction or a signed or unsigned comparison. A separate adder computes the next PC.
-- The [load/store unit](lsu.sv) handles little-endian byte selection, sign and zero extension, and store masks. Misaligned loads and stores suppress the corresponding register or memory write without raising a trap.
-
-## Testbenches
-
-- [alu_tb.sv](alu_tb.sv) checks the result and zero flag for all ten ALU operations and six unused control codes.
-- [single_cycle_cpu_tb.sv](single_cycle_cpu_tb.sv) runs the [memory test program](riscvtest.txt) for 300 cycles and prints `x10`. The expected value is `0xCCDDCCDD`.
