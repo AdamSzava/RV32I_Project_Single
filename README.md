@@ -36,7 +36,7 @@ The core omits `FENCE`, `ECALL` and `EBREAK`.
 | Sum of primes | `x11` | 6081 |
 | Largest prime | `x12` | 251 |
 
-The corresponding machine code is in `prime_sieve.hex`. The program requires at least 524 bytes of data memory and reaches its terminal loop after 3,257 instructions.
+The corresponding machine code is in `riscvtest.txt`. The program requires at least 524 bytes of data memory and reaches its terminal loop after 3,257 instructions.
 
 
 ## References
