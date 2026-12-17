@@ -1,0 +1,5060 @@
+// Copyright (C) 2025  Altera Corporation. All rights reserved.
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and any partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, the Altera Quartus Prime License Agreement,
+// the Altera IP License Agreement, or other applicable license
+// agreement, including, without limitation, that your use is for
+// the sole purpose of programming logic devices manufactured by
+// Altera and sold by Altera or its authorized distributors.  Please
+// refer to the Altera Software License Subscription Agreements 
+// on the Quartus Prime software download page.
+
+// VENDOR "Altera"
+// PROGRAM "Quartus Prime"
+// VERSION "Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition"
+
+// DATE "12/16/2026 21:07:45"
+
+// 
+// Device: Altera 10M50DAF484C7G Package FBGA484
+// 
+
+// 
+// This Verilog file should be used for Questa Altera FPGA (Verilog) only
+// 
+
+`timescale 1 ps/ 1 ps
+
+module single_cycle_cpu (
+	clk,
+	reset,
+	test);
+input 	clk;
+input 	reset;
+output 	[31:0] test;
+
+wire gnd;
+wire vcc;
+wire unknown;
+
+assign gnd = 1'b0;
+assign vcc = 1'b1;
+assign unknown = 1'bx;
+
+tri1 devclrn;
+tri1 devpor;
+tri1 devoe;
+wire \test[0]~output_o ;
+wire \test[1]~output_o ;
+wire \test[2]~output_o ;
+wire \test[3]~output_o ;
+wire \test[4]~output_o ;
+wire \test[5]~output_o ;
+wire \test[6]~output_o ;
+wire \test[7]~output_o ;
+wire \test[8]~output_o ;
+wire \test[9]~output_o ;
+wire \test[10]~output_o ;
+wire \test[11]~output_o ;
+wire \test[12]~output_o ;
+wire \test[13]~output_o ;
+wire \test[14]~output_o ;
+wire \test[15]~output_o ;
+wire \test[16]~output_o ;
+wire \test[17]~output_o ;
+wire \test[18]~output_o ;
+wire \test[19]~output_o ;
+wire \test[20]~output_o ;
+wire \test[21]~output_o ;
+wire \test[22]~output_o ;
+wire \test[23]~output_o ;
+wire \test[24]~output_o ;
+wire \test[25]~output_o ;
+wire \test[26]~output_o ;
+wire \test[27]~output_o ;
+wire \test[28]~output_o ;
+wire \test[29]~output_o ;
+wire \test[30]~output_o ;
+wire \test[31]~output_o ;
+wire \clk~input_o ;
+wire \pc1|pc_out[2]~6_combout ;
+wire \reset~input_o ;
+wire \pc1|pc_out[2]~7 ;
+wire \pc1|pc_out[3]~8_combout ;
+wire \pc1|pc_out[3]~9 ;
+wire \pc1|pc_out[4]~10_combout ;
+wire \pc1|pc_out[4]~11 ;
+wire \pc1|pc_out[5]~12_combout ;
+wire \pc1|pc_out[5]~13 ;
+wire \pc1|pc_out[6]~14_combout ;
+wire \pc1|pc_out[6]~15 ;
+wire \pc1|pc_out[7]~16_combout ;
+wire \imem1|mem~4_combout ;
+wire \imem1|mem~7_combout ;
+wire \imem1|mem~0_combout ;
+wire \imem1|mem~1_combout ;
+wire \imem1|mem~5_combout ;
+wire \imem1|mem~6_combout ;
+wire \reg_file1|Decoder0~1_combout ;
+wire \reg_file1|mem[5][0]~q ;
+wire \reg_file1|Decoder0~2_combout ;
+wire \reg_file1|mem[4][0]~q ;
+wire \imem1|mem~2_combout ;
+wire \imem1|mem~3_combout ;
+wire \reg_file1|Mux31~0_combout ;
+wire \alu1|Add0~3_combout ;
+wire \alu1|Add0~546_combout ;
+wire \alu1|Add0~481_cout ;
+wire \alu1|Add0~482_combout ;
+wire \reg_file1|Decoder0~0_combout ;
+wire \reg_file1|mem[10][0]~q ;
+wire \reg_file1|mem[5][1]~q ;
+wire \reg_file1|mem[4][1]~q ;
+wire \reg_file1|Mux30~0_combout ;
+wire \alu1|Add0~18_combout ;
+wire \alu1|Add0~547_combout ;
+wire \alu1|Add0~483 ;
+wire \alu1|Add0~484_combout ;
+wire \reg_file1|mem[10][1]~q ;
+wire \reg_file1|mem[5][2]~q ;
+wire \reg_file1|mem[4][2]~q ;
+wire \reg_file1|Mux29~0_combout ;
+wire \alu1|Add0~33_combout ;
+wire \alu1|Add0~548_combout ;
+wire \alu1|Add0~485 ;
+wire \alu1|Add0~486_combout ;
+wire \reg_file1|mem[10][2]~q ;
+wire \reg_file1|mem[5][3]~q ;
+wire \reg_file1|mem[4][3]~q ;
+wire \reg_file1|Mux28~0_combout ;
+wire \alu1|Add0~48_combout ;
+wire \alu1|Add0~549_combout ;
+wire \alu1|Add0~487 ;
+wire \alu1|Add0~488_combout ;
+wire \reg_file1|mem[10][3]~q ;
+wire \reg_file1|mem[5][4]~q ;
+wire \reg_file1|mem[4][4]~q ;
+wire \reg_file1|Mux27~0_combout ;
+wire \alu1|Add0~63_combout ;
+wire \alu1|Add0~550_combout ;
+wire \alu1|Add0~489 ;
+wire \alu1|Add0~490_combout ;
+wire \reg_file1|mem[10][4]~q ;
+wire \reg_file1|mem[5][5]~q ;
+wire \reg_file1|mem[4][5]~q ;
+wire \reg_file1|Mux26~0_combout ;
+wire \alu1|Add0~78_combout ;
+wire \alu1|Add0~551_combout ;
+wire \alu1|Add0~491 ;
+wire \alu1|Add0~492_combout ;
+wire \reg_file1|mem[10][5]~q ;
+wire \reg_file1|mem[5][6]~q ;
+wire \reg_file1|mem[4][6]~q ;
+wire \reg_file1|Mux25~0_combout ;
+wire \alu1|Add0~93_combout ;
+wire \alu1|Add0~552_combout ;
+wire \alu1|Add0~493 ;
+wire \alu1|Add0~494_combout ;
+wire \reg_file1|mem[10][6]~q ;
+wire \reg_file1|mem[5][7]~q ;
+wire \reg_file1|mem[4][7]~q ;
+wire \reg_file1|Mux24~0_combout ;
+wire \alu1|Add0~108_combout ;
+wire \alu1|Add0~553_combout ;
+wire \alu1|Add0~495 ;
+wire \alu1|Add0~496_combout ;
+wire \reg_file1|mem[10][7]~q ;
+wire \reg_file1|mem[5][8]~q ;
+wire \reg_file1|mem[4][8]~q ;
+wire \reg_file1|Mux23~0_combout ;
+wire \alu1|Add0~123_combout ;
+wire \alu1|Add0~554_combout ;
+wire \alu1|Add0~497 ;
+wire \alu1|Add0~498_combout ;
+wire \reg_file1|mem[10][8]~q ;
+wire \reg_file1|mem[5][9]~q ;
+wire \reg_file1|mem[4][9]~q ;
+wire \reg_file1|Mux22~0_combout ;
+wire \alu1|Add0~138_combout ;
+wire \alu1|Add0~555_combout ;
+wire \alu1|Add0~499 ;
+wire \alu1|Add0~500_combout ;
+wire \reg_file1|mem[10][9]~q ;
+wire \reg_file1|mem[5][10]~q ;
+wire \reg_file1|mem[4][10]~q ;
+wire \reg_file1|Mux21~0_combout ;
+wire \alu1|Add0~153_combout ;
+wire \alu1|Add0~556_combout ;
+wire \alu1|Add0~501 ;
+wire \alu1|Add0~502_combout ;
+wire \reg_file1|mem[10][10]~q ;
+wire \reg_file1|mem[5][11]~q ;
+wire \reg_file1|mem[4][11]~q ;
+wire \reg_file1|Mux20~0_combout ;
+wire \alu1|Add0~168_combout ;
+wire \alu1|Add0~557_combout ;
+wire \alu1|Add0~503 ;
+wire \alu1|Add0~504_combout ;
+wire \reg_file1|mem[10][11]~q ;
+wire \reg_file1|mem[5][12]~q ;
+wire \reg_file1|mem[4][12]~q ;
+wire \reg_file1|Mux19~0_combout ;
+wire \alu1|Add0~183_combout ;
+wire \alu1|Add0~558_combout ;
+wire \alu1|Add0~505 ;
+wire \alu1|Add0~506_combout ;
+wire \reg_file1|mem[10][12]~q ;
+wire \reg_file1|mem[5][13]~q ;
+wire \reg_file1|mem[4][13]~q ;
+wire \reg_file1|Mux18~0_combout ;
+wire \alu1|Add0~198_combout ;
+wire \alu1|Add0~559_combout ;
+wire \alu1|Add0~507 ;
+wire \alu1|Add0~508_combout ;
+wire \reg_file1|mem[10][13]~q ;
+wire \reg_file1|mem[5][14]~q ;
+wire \reg_file1|mem[4][14]~q ;
+wire \reg_file1|Mux17~0_combout ;
+wire \alu1|Add0~213_combout ;
+wire \alu1|Add0~560_combout ;
+wire \alu1|Add0~509 ;
+wire \alu1|Add0~510_combout ;
+wire \reg_file1|mem[10][14]~q ;
+wire \reg_file1|mem[5][15]~q ;
+wire \reg_file1|mem[4][15]~q ;
+wire \reg_file1|Mux16~0_combout ;
+wire \alu1|Add0~228_combout ;
+wire \alu1|Add0~561_combout ;
+wire \alu1|Add0~511 ;
+wire \alu1|Add0~512_combout ;
+wire \reg_file1|mem[10][15]~q ;
+wire \reg_file1|mem[5][16]~q ;
+wire \reg_file1|mem[4][16]~q ;
+wire \reg_file1|Mux15~0_combout ;
+wire \alu1|Add0~243_combout ;
+wire \alu1|Add0~562_combout ;
+wire \alu1|Add0~513 ;
+wire \alu1|Add0~514_combout ;
+wire \reg_file1|mem[10][16]~q ;
+wire \reg_file1|mem[5][17]~q ;
+wire \reg_file1|mem[4][17]~q ;
+wire \reg_file1|Mux14~0_combout ;
+wire \alu1|Add0~258_combout ;
+wire \alu1|Add0~563_combout ;
+wire \alu1|Add0~515 ;
+wire \alu1|Add0~516_combout ;
+wire \reg_file1|mem[10][17]~q ;
+wire \reg_file1|mem[5][18]~q ;
+wire \reg_file1|mem[4][18]~q ;
+wire \reg_file1|Mux13~0_combout ;
+wire \alu1|Add0~273_combout ;
+wire \alu1|Add0~564_combout ;
+wire \alu1|Add0~517 ;
+wire \alu1|Add0~518_combout ;
+wire \reg_file1|mem[10][18]~q ;
+wire \reg_file1|mem[5][19]~q ;
+wire \reg_file1|mem[4][19]~q ;
+wire \reg_file1|Mux12~0_combout ;
+wire \alu1|Add0~288_combout ;
+wire \alu1|Add0~565_combout ;
+wire \alu1|Add0~519 ;
+wire \alu1|Add0~520_combout ;
+wire \reg_file1|mem[10][19]~q ;
+wire \reg_file1|mem[5][20]~q ;
+wire \reg_file1|mem[4][20]~q ;
+wire \reg_file1|Mux11~0_combout ;
+wire \alu1|Add0~303_combout ;
+wire \alu1|Add0~566_combout ;
+wire \alu1|Add0~521 ;
+wire \alu1|Add0~522_combout ;
+wire \reg_file1|mem[10][20]~q ;
+wire \reg_file1|mem[5][21]~q ;
+wire \reg_file1|mem[4][21]~q ;
+wire \reg_file1|Mux10~0_combout ;
+wire \alu1|Add0~318_combout ;
+wire \alu1|Add0~567_combout ;
+wire \alu1|Add0~523 ;
+wire \alu1|Add0~524_combout ;
+wire \reg_file1|mem[10][21]~q ;
+wire \reg_file1|mem[5][22]~q ;
+wire \reg_file1|mem[4][22]~q ;
+wire \reg_file1|Mux9~0_combout ;
+wire \alu1|Add0~333_combout ;
+wire \alu1|Add0~568_combout ;
+wire \alu1|Add0~525 ;
+wire \alu1|Add0~526_combout ;
+wire \reg_file1|mem[10][22]~q ;
+wire \reg_file1|mem[5][23]~q ;
+wire \reg_file1|mem[4][23]~q ;
+wire \reg_file1|Mux8~0_combout ;
+wire \alu1|Add0~348_combout ;
+wire \alu1|Add0~569_combout ;
+wire \alu1|Add0~527 ;
+wire \alu1|Add0~528_combout ;
+wire \reg_file1|mem[10][23]~q ;
+wire \reg_file1|mem[5][24]~q ;
+wire \reg_file1|mem[4][24]~q ;
+wire \reg_file1|Mux7~0_combout ;
+wire \alu1|Add0~363_combout ;
+wire \alu1|Add0~570_combout ;
+wire \alu1|Add0~529 ;
+wire \alu1|Add0~530_combout ;
+wire \reg_file1|mem[10][24]~q ;
+wire \reg_file1|mem[5][25]~q ;
+wire \reg_file1|mem[4][25]~q ;
+wire \reg_file1|Mux6~0_combout ;
+wire \alu1|Add0~378_combout ;
+wire \alu1|Add0~571_combout ;
+wire \alu1|Add0~531 ;
+wire \alu1|Add0~532_combout ;
+wire \reg_file1|mem[10][25]~q ;
+wire \reg_file1|mem[5][26]~q ;
+wire \reg_file1|mem[4][26]~q ;
+wire \reg_file1|Mux5~0_combout ;
+wire \alu1|Add0~393_combout ;
+wire \alu1|Add0~572_combout ;
+wire \alu1|Add0~533 ;
+wire \alu1|Add0~534_combout ;
+wire \reg_file1|mem[10][26]~q ;
+wire \reg_file1|mem[5][27]~q ;
+wire \reg_file1|mem[4][27]~q ;
+wire \reg_file1|Mux4~0_combout ;
+wire \alu1|Add0~408_combout ;
+wire \alu1|Add0~573_combout ;
+wire \alu1|Add0~535 ;
+wire \alu1|Add0~536_combout ;
+wire \reg_file1|mem[10][27]~q ;
+wire \reg_file1|mem[5][28]~q ;
+wire \reg_file1|mem[4][28]~q ;
+wire \reg_file1|Mux3~0_combout ;
+wire \alu1|Add0~423_combout ;
+wire \alu1|Add0~574_combout ;
+wire \alu1|Add0~537 ;
+wire \alu1|Add0~538_combout ;
+wire \reg_file1|mem[10][28]~q ;
+wire \reg_file1|mem[5][29]~q ;
+wire \reg_file1|mem[4][29]~q ;
+wire \reg_file1|Mux2~0_combout ;
+wire \alu1|Add0~438_combout ;
+wire \alu1|Add0~575_combout ;
+wire \alu1|Add0~539 ;
+wire \alu1|Add0~540_combout ;
+wire \reg_file1|mem[10][29]~q ;
+wire \reg_file1|mem[5][30]~q ;
+wire \reg_file1|mem[4][30]~q ;
+wire \reg_file1|Mux1~0_combout ;
+wire \alu1|Add0~453_combout ;
+wire \alu1|Add0~576_combout ;
+wire \alu1|Add0~541 ;
+wire \alu1|Add0~542_combout ;
+wire \reg_file1|mem[10][30]~q ;
+wire \reg_file1|mem[5][31]~q ;
+wire \reg_file1|mem[4][31]~q ;
+wire \reg_file1|Mux0~0_combout ;
+wire \alu1|Add0~468_combout ;
+wire \alu1|Add0~577_combout ;
+wire \alu1|Add0~543 ;
+wire \alu1|Add0~544_combout ;
+wire \reg_file1|mem[10][31]~q ;
+wire [31:0] \pc1|pc_out ;
+
+
+fiftyfivenm_io_obuf \test[0]~output (
+	.i(\reg_file1|mem[10][0]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[0]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[0]~output .bus_hold = "false";
+defparam \test[0]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[1]~output (
+	.i(\reg_file1|mem[10][1]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[1]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[1]~output .bus_hold = "false";
+defparam \test[1]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[2]~output (
+	.i(\reg_file1|mem[10][2]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[2]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[2]~output .bus_hold = "false";
+defparam \test[2]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[3]~output (
+	.i(\reg_file1|mem[10][3]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[3]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[3]~output .bus_hold = "false";
+defparam \test[3]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[4]~output (
+	.i(\reg_file1|mem[10][4]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[4]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[4]~output .bus_hold = "false";
+defparam \test[4]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[5]~output (
+	.i(\reg_file1|mem[10][5]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[5]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[5]~output .bus_hold = "false";
+defparam \test[5]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[6]~output (
+	.i(\reg_file1|mem[10][6]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[6]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[6]~output .bus_hold = "false";
+defparam \test[6]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[7]~output (
+	.i(\reg_file1|mem[10][7]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[7]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[7]~output .bus_hold = "false";
+defparam \test[7]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[8]~output (
+	.i(\reg_file1|mem[10][8]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[8]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[8]~output .bus_hold = "false";
+defparam \test[8]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[9]~output (
+	.i(\reg_file1|mem[10][9]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[9]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[9]~output .bus_hold = "false";
+defparam \test[9]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[10]~output (
+	.i(\reg_file1|mem[10][10]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[10]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[10]~output .bus_hold = "false";
+defparam \test[10]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[11]~output (
+	.i(\reg_file1|mem[10][11]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[11]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[11]~output .bus_hold = "false";
+defparam \test[11]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[12]~output (
+	.i(\reg_file1|mem[10][12]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[12]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[12]~output .bus_hold = "false";
+defparam \test[12]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[13]~output (
+	.i(\reg_file1|mem[10][13]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[13]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[13]~output .bus_hold = "false";
+defparam \test[13]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[14]~output (
+	.i(\reg_file1|mem[10][14]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[14]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[14]~output .bus_hold = "false";
+defparam \test[14]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[15]~output (
+	.i(\reg_file1|mem[10][15]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[15]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[15]~output .bus_hold = "false";
+defparam \test[15]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[16]~output (
+	.i(\reg_file1|mem[10][16]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[16]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[16]~output .bus_hold = "false";
+defparam \test[16]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[17]~output (
+	.i(\reg_file1|mem[10][17]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[17]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[17]~output .bus_hold = "false";
+defparam \test[17]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[18]~output (
+	.i(\reg_file1|mem[10][18]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[18]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[18]~output .bus_hold = "false";
+defparam \test[18]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[19]~output (
+	.i(\reg_file1|mem[10][19]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[19]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[19]~output .bus_hold = "false";
+defparam \test[19]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[20]~output (
+	.i(\reg_file1|mem[10][20]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[20]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[20]~output .bus_hold = "false";
+defparam \test[20]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[21]~output (
+	.i(\reg_file1|mem[10][21]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[21]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[21]~output .bus_hold = "false";
+defparam \test[21]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[22]~output (
+	.i(\reg_file1|mem[10][22]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[22]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[22]~output .bus_hold = "false";
+defparam \test[22]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[23]~output (
+	.i(\reg_file1|mem[10][23]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[23]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[23]~output .bus_hold = "false";
+defparam \test[23]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[24]~output (
+	.i(\reg_file1|mem[10][24]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[24]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[24]~output .bus_hold = "false";
+defparam \test[24]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[25]~output (
+	.i(\reg_file1|mem[10][25]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[25]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[25]~output .bus_hold = "false";
+defparam \test[25]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[26]~output (
+	.i(\reg_file1|mem[10][26]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[26]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[26]~output .bus_hold = "false";
+defparam \test[26]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[27]~output (
+	.i(\reg_file1|mem[10][27]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[27]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[27]~output .bus_hold = "false";
+defparam \test[27]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[28]~output (
+	.i(\reg_file1|mem[10][28]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[28]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[28]~output .bus_hold = "false";
+defparam \test[28]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[29]~output (
+	.i(\reg_file1|mem[10][29]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[29]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[29]~output .bus_hold = "false";
+defparam \test[29]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[30]~output (
+	.i(\reg_file1|mem[10][30]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[30]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[30]~output .bus_hold = "false";
+defparam \test[30]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_obuf \test[31]~output (
+	.i(\reg_file1|mem[10][31]~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\test[31]~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \test[31]~output .bus_hold = "false";
+defparam \test[31]~output .open_drain_output = "false";
+// synopsys translate_on
+
+fiftyfivenm_io_ibuf \clk~input (
+	.i(clk),
+	.ibar(gnd),
+	.nsleep(vcc),
+	.o(\clk~input_o ));
+// synopsys translate_off
+defparam \clk~input .bus_hold = "false";
+defparam \clk~input .listen_to_nsleep_signal = "false";
+defparam \clk~input .simulate_z_as = "z";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \pc1|pc_out[2]~6 (
+// Equation(s):
+// \pc1|pc_out[2]~6_combout  = \pc1|pc_out [2] $ (VCC)
+// \pc1|pc_out[2]~7  = CARRY(\pc1|pc_out [2])
+
+	.dataa(\pc1|pc_out [2]),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(gnd),
+	.combout(\pc1|pc_out[2]~6_combout ),
+	.cout(\pc1|pc_out[2]~7 ));
+// synopsys translate_off
+defparam \pc1|pc_out[2]~6 .lut_mask = 16'h55AA;
+defparam \pc1|pc_out[2]~6 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_io_ibuf \reset~input (
+	.i(reset),
+	.ibar(gnd),
+	.nsleep(vcc),
+	.o(\reset~input_o ));
+// synopsys translate_off
+defparam \reset~input .bus_hold = "false";
+defparam \reset~input .listen_to_nsleep_signal = "false";
+defparam \reset~input .simulate_z_as = "z";
+// synopsys translate_on
+
+dffeas \pc1|pc_out[2] (
+	.clk(\clk~input_o ),
+	.d(\pc1|pc_out[2]~6_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(\reset~input_o ),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\pc1|pc_out [2]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \pc1|pc_out[2] .is_wysiwyg = "true";
+defparam \pc1|pc_out[2] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \pc1|pc_out[3]~8 (
+// Equation(s):
+// \pc1|pc_out[3]~8_combout  = (\pc1|pc_out [3] & (!\pc1|pc_out[2]~7 )) # (!\pc1|pc_out [3] & ((\pc1|pc_out[2]~7 ) # (GND)))
+// \pc1|pc_out[3]~9  = CARRY((!\pc1|pc_out[2]~7 ) # (!\pc1|pc_out [3]))
+
+	.dataa(\pc1|pc_out [3]),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\pc1|pc_out[2]~7 ),
+	.combout(\pc1|pc_out[3]~8_combout ),
+	.cout(\pc1|pc_out[3]~9 ));
+// synopsys translate_off
+defparam \pc1|pc_out[3]~8 .lut_mask = 16'h5A5F;
+defparam \pc1|pc_out[3]~8 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \pc1|pc_out[3] (
+	.clk(\clk~input_o ),
+	.d(\pc1|pc_out[3]~8_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(\reset~input_o ),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\pc1|pc_out [3]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \pc1|pc_out[3] .is_wysiwyg = "true";
+defparam \pc1|pc_out[3] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \pc1|pc_out[4]~10 (
+// Equation(s):
+// \pc1|pc_out[4]~10_combout  = (\pc1|pc_out [4] & (\pc1|pc_out[3]~9  $ (GND))) # (!\pc1|pc_out [4] & (!\pc1|pc_out[3]~9  & VCC))
+// \pc1|pc_out[4]~11  = CARRY((\pc1|pc_out [4] & !\pc1|pc_out[3]~9 ))
+
+	.dataa(\pc1|pc_out [4]),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\pc1|pc_out[3]~9 ),
+	.combout(\pc1|pc_out[4]~10_combout ),
+	.cout(\pc1|pc_out[4]~11 ));
+// synopsys translate_off
+defparam \pc1|pc_out[4]~10 .lut_mask = 16'hA50A;
+defparam \pc1|pc_out[4]~10 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \pc1|pc_out[4] (
+	.clk(\clk~input_o ),
+	.d(\pc1|pc_out[4]~10_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(\reset~input_o ),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\pc1|pc_out [4]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \pc1|pc_out[4] .is_wysiwyg = "true";
+defparam \pc1|pc_out[4] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \pc1|pc_out[5]~12 (
+// Equation(s):
+// \pc1|pc_out[5]~12_combout  = (\pc1|pc_out [5] & (!\pc1|pc_out[4]~11 )) # (!\pc1|pc_out [5] & ((\pc1|pc_out[4]~11 ) # (GND)))
+// \pc1|pc_out[5]~13  = CARRY((!\pc1|pc_out[4]~11 ) # (!\pc1|pc_out [5]))
+
+	.dataa(\pc1|pc_out [5]),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\pc1|pc_out[4]~11 ),
+	.combout(\pc1|pc_out[5]~12_combout ),
+	.cout(\pc1|pc_out[5]~13 ));
+// synopsys translate_off
+defparam \pc1|pc_out[5]~12 .lut_mask = 16'h5A5F;
+defparam \pc1|pc_out[5]~12 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \pc1|pc_out[5] (
+	.clk(\clk~input_o ),
+	.d(\pc1|pc_out[5]~12_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(\reset~input_o ),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\pc1|pc_out [5]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \pc1|pc_out[5] .is_wysiwyg = "true";
+defparam \pc1|pc_out[5] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \pc1|pc_out[6]~14 (
+// Equation(s):
+// \pc1|pc_out[6]~14_combout  = (\pc1|pc_out [6] & (\pc1|pc_out[5]~13  $ (GND))) # (!\pc1|pc_out [6] & (!\pc1|pc_out[5]~13  & VCC))
+// \pc1|pc_out[6]~15  = CARRY((\pc1|pc_out [6] & !\pc1|pc_out[5]~13 ))
+
+	.dataa(\pc1|pc_out [6]),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\pc1|pc_out[5]~13 ),
+	.combout(\pc1|pc_out[6]~14_combout ),
+	.cout(\pc1|pc_out[6]~15 ));
+// synopsys translate_off
+defparam \pc1|pc_out[6]~14 .lut_mask = 16'hA50A;
+defparam \pc1|pc_out[6]~14 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \pc1|pc_out[6] (
+	.clk(\clk~input_o ),
+	.d(\pc1|pc_out[6]~14_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(\reset~input_o ),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\pc1|pc_out [6]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \pc1|pc_out[6] .is_wysiwyg = "true";
+defparam \pc1|pc_out[6] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \pc1|pc_out[7]~16 (
+// Equation(s):
+// \pc1|pc_out[7]~16_combout  = \pc1|pc_out [7] $ (\pc1|pc_out[6]~15 )
+
+	.dataa(\pc1|pc_out [7]),
+	.datab(gnd),
+	.datac(gnd),
+	.datad(gnd),
+	.cin(\pc1|pc_out[6]~15 ),
+	.combout(\pc1|pc_out[7]~16_combout ),
+	.cout());
+// synopsys translate_off
+defparam \pc1|pc_out[7]~16 .lut_mask = 16'h5A5A;
+defparam \pc1|pc_out[7]~16 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \pc1|pc_out[7] (
+	.clk(\clk~input_o ),
+	.d(\pc1|pc_out[7]~16_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(\reset~input_o ),
+	.sload(gnd),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\pc1|pc_out [7]),
+	.prn(vcc));
+// synopsys translate_off
+defparam \pc1|pc_out[7] .is_wysiwyg = "true";
+defparam \pc1|pc_out[7] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \imem1|mem~4 (
+// Equation(s):
+// \imem1|mem~4_combout  = (!\pc1|pc_out [4] & (!\pc1|pc_out [5] & (!\pc1|pc_out [6] & !\pc1|pc_out [7])))
+
+	.dataa(\pc1|pc_out [4]),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [6]),
+	.datad(\pc1|pc_out [7]),
+	.cin(gnd),
+	.combout(\imem1|mem~4_combout ),
+	.cout());
+// synopsys translate_off
+defparam \imem1|mem~4 .lut_mask = 16'h0001;
+defparam \imem1|mem~4 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \imem1|mem~7 (
+// Equation(s):
+// \imem1|mem~7_combout  = (\pc1|pc_out [2] & (\pc1|pc_out [3] & \imem1|mem~4_combout ))
+
+	.dataa(\pc1|pc_out [2]),
+	.datab(\pc1|pc_out [3]),
+	.datac(\imem1|mem~4_combout ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\imem1|mem~7_combout ),
+	.cout());
+// synopsys translate_off
+defparam \imem1|mem~7 .lut_mask = 16'h8080;
+defparam \imem1|mem~7 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \imem1|mem~0 (
+// Equation(s):
+// \imem1|mem~0_combout  = (!\pc1|pc_out [3] & (!\pc1|pc_out [5] & !\pc1|pc_out [7]))
+
+	.dataa(\pc1|pc_out [3]),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [7]),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\imem1|mem~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \imem1|mem~0 .lut_mask = 16'h0101;
+defparam \imem1|mem~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \imem1|mem~1 (
+// Equation(s):
+// \imem1|mem~1_combout  = (\pc1|pc_out [4] & (!\pc1|pc_out [2] & (!\pc1|pc_out [6] & \imem1|mem~0_combout )))
+
+	.dataa(\pc1|pc_out [4]),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [6]),
+	.datad(\imem1|mem~0_combout ),
+	.cin(gnd),
+	.combout(\imem1|mem~1_combout ),
+	.cout());
+// synopsys translate_off
+defparam \imem1|mem~1 .lut_mask = 16'h0200;
+defparam \imem1|mem~1 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \imem1|mem~5 (
+// Equation(s):
+// \imem1|mem~5_combout  = (\pc1|pc_out [5]) # ((\pc1|pc_out [4] & ((\pc1|pc_out [2]) # (\pc1|pc_out [3]))))
+
+	.dataa(\pc1|pc_out [2]),
+	.datab(\pc1|pc_out [3]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [5]),
+	.cin(gnd),
+	.combout(\imem1|mem~5_combout ),
+	.cout());
+// synopsys translate_off
+defparam \imem1|mem~5 .lut_mask = 16'hFFE0;
+defparam \imem1|mem~5 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \imem1|mem~6 (
+// Equation(s):
+// \imem1|mem~6_combout  = (\pc1|pc_out [6]) # ((\pc1|pc_out [7]) # (\imem1|mem~5_combout ))
+
+	.dataa(\pc1|pc_out [6]),
+	.datab(\pc1|pc_out [7]),
+	.datac(\imem1|mem~5_combout ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\imem1|mem~6_combout ),
+	.cout());
+// synopsys translate_off
+defparam \imem1|mem~6 .lut_mask = 16'hFEFE;
+defparam \imem1|mem~6 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Decoder0~1 (
+// Equation(s):
+// \reg_file1|Decoder0~1_combout  = (\imem1|mem~4_combout  & (\imem1|mem~7_combout  & (!\imem1|mem~1_combout  & !\imem1|mem~6_combout )))
+
+	.dataa(\imem1|mem~4_combout ),
+	.datab(\imem1|mem~7_combout ),
+	.datac(\imem1|mem~1_combout ),
+	.datad(\imem1|mem~6_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Decoder0~1_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Decoder0~1 .lut_mask = 16'h0008;
+defparam \reg_file1|Decoder0~1 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][0] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~482_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][0]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][0] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][0] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Decoder0~2 (
+// Equation(s):
+// \reg_file1|Decoder0~2_combout  = (\imem1|mem~4_combout  & (!\imem1|mem~1_combout  & (!\imem1|mem~7_combout  & !\imem1|mem~6_combout )))
+
+	.dataa(\imem1|mem~4_combout ),
+	.datab(\imem1|mem~1_combout ),
+	.datac(\imem1|mem~7_combout ),
+	.datad(\imem1|mem~6_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Decoder0~2_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Decoder0~2 .lut_mask = 16'h0002;
+defparam \reg_file1|Decoder0~2 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][0] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~482_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][0]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][0] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][0] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \imem1|mem~2 (
+// Equation(s):
+// \imem1|mem~2_combout  = (!\pc1|pc_out [5] & (\pc1|pc_out [4] $ (((\pc1|pc_out [2]) # (\pc1|pc_out [3])))))
+
+	.dataa(\pc1|pc_out [2]),
+	.datab(\pc1|pc_out [3]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [5]),
+	.cin(gnd),
+	.combout(\imem1|mem~2_combout ),
+	.cout());
+// synopsys translate_off
+defparam \imem1|mem~2 .lut_mask = 16'h001E;
+defparam \imem1|mem~2 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \imem1|mem~3 (
+// Equation(s):
+// \imem1|mem~3_combout  = (\imem1|mem~2_combout  & (!\pc1|pc_out [6] & !\pc1|pc_out [7]))
+
+	.dataa(\imem1|mem~2_combout ),
+	.datab(gnd),
+	.datac(\pc1|pc_out [6]),
+	.datad(\pc1|pc_out [7]),
+	.cin(gnd),
+	.combout(\imem1|mem~3_combout ),
+	.cout());
+// synopsys translate_off
+defparam \imem1|mem~3 .lut_mask = 16'h000A;
+defparam \imem1|mem~3 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux31~0 (
+// Equation(s):
+// \reg_file1|Mux31~0_combout  = (\imem1|mem~1_combout  & ((\reg_file1|mem[5][0]~q ) # ((!\imem1|mem~3_combout )))) # (!\imem1|mem~1_combout  & (((\reg_file1|mem[4][0]~q  & \imem1|mem~3_combout ))))
+
+	.dataa(\reg_file1|mem[5][0]~q ),
+	.datab(\reg_file1|mem[4][0]~q ),
+	.datac(\imem1|mem~1_combout ),
+	.datad(\imem1|mem~3_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux31~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux31~0 .lut_mask = 16'hACF0;
+defparam \reg_file1|Mux31~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~3 (
+// Equation(s):
+// \alu1|Add0~3_combout  = (!\pc1|pc_out [7] & (((\reg_file1|mem[4][0]~q  & !\pc1|pc_out [2])) # (!\pc1|pc_out [3])))
+
+	.dataa(\reg_file1|mem[4][0]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [3]),
+	.datad(\pc1|pc_out [7]),
+	.cin(gnd),
+	.combout(\alu1|Add0~3_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~3 .lut_mask = 16'h002F;
+defparam \alu1|Add0~3 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~546 (
+// Equation(s):
+// \alu1|Add0~546_combout  = (\alu1|Add0~3_combout  & (!\pc1|pc_out [6] & (!\pc1|pc_out [5] & !\pc1|pc_out [4])))
+
+	.dataa(\alu1|Add0~3_combout ),
+	.datab(\pc1|pc_out [6]),
+	.datac(\pc1|pc_out [5]),
+	.datad(\pc1|pc_out [4]),
+	.cin(gnd),
+	.combout(\alu1|Add0~546_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~546 .lut_mask = 16'h0002;
+defparam \alu1|Add0~546 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~481 (
+// Equation(s):
+// \alu1|Add0~481_cout  = CARRY((\imem1|mem~7_combout  & !\imem1|mem~6_combout ))
+
+	.dataa(\imem1|mem~7_combout ),
+	.datab(\imem1|mem~6_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(gnd),
+	.combout(),
+	.cout(\alu1|Add0~481_cout ));
+// synopsys translate_off
+defparam \alu1|Add0~481 .lut_mask = 16'h0022;
+defparam \alu1|Add0~481 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~482 (
+// Equation(s):
+// \alu1|Add0~482_combout  = (\reg_file1|Mux31~0_combout  & ((\alu1|Add0~546_combout  & (\alu1|Add0~481_cout  & VCC)) # (!\alu1|Add0~546_combout  & (!\alu1|Add0~481_cout )))) # (!\reg_file1|Mux31~0_combout  & ((\alu1|Add0~546_combout  & (!\alu1|Add0~481_cout 
+// )) # (!\alu1|Add0~546_combout  & ((\alu1|Add0~481_cout ) # (GND)))))
+// \alu1|Add0~483  = CARRY((\reg_file1|Mux31~0_combout  & (!\alu1|Add0~546_combout  & !\alu1|Add0~481_cout )) # (!\reg_file1|Mux31~0_combout  & ((!\alu1|Add0~481_cout ) # (!\alu1|Add0~546_combout ))))
+
+	.dataa(\reg_file1|Mux31~0_combout ),
+	.datab(\alu1|Add0~546_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~481_cout ),
+	.combout(\alu1|Add0~482_combout ),
+	.cout(\alu1|Add0~483 ));
+// synopsys translate_off
+defparam \alu1|Add0~482 .lut_mask = 16'h9617;
+defparam \alu1|Add0~482 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Decoder0~0 (
+// Equation(s):
+// \reg_file1|Decoder0~0_combout  = (\imem1|mem~1_combout  & (!\imem1|mem~4_combout  & (!\imem1|mem~7_combout  & !\imem1|mem~6_combout )))
+
+	.dataa(\imem1|mem~1_combout ),
+	.datab(\imem1|mem~4_combout ),
+	.datac(\imem1|mem~7_combout ),
+	.datad(\imem1|mem~6_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Decoder0~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Decoder0~0 .lut_mask = 16'h0002;
+defparam \reg_file1|Decoder0~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][0] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~482_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][0]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][0] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][0] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][1] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~484_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][1]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][1] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][1] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][1] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~484_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][1]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][1] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][1] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux30~0 (
+// Equation(s):
+// \reg_file1|Mux30~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][1]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][1]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][1]~q ),
+	.datac(\reg_file1|mem[4][1]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux30~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux30~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux30~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~18 (
+// Equation(s):
+// \alu1|Add0~18_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][1]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][1]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~18_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~18 .lut_mask = 16'h000E;
+defparam \alu1|Add0~18 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~547 (
+// Equation(s):
+// \alu1|Add0~547_combout  = (\alu1|Add0~18_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~18_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~547_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~547 .lut_mask = 16'h0200;
+defparam \alu1|Add0~547 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~484 (
+// Equation(s):
+// \alu1|Add0~484_combout  = ((\reg_file1|Mux30~0_combout  $ (\alu1|Add0~547_combout  $ (!\alu1|Add0~483 )))) # (GND)
+// \alu1|Add0~485  = CARRY((\reg_file1|Mux30~0_combout  & ((\alu1|Add0~547_combout ) # (!\alu1|Add0~483 ))) # (!\reg_file1|Mux30~0_combout  & (\alu1|Add0~547_combout  & !\alu1|Add0~483 )))
+
+	.dataa(\reg_file1|Mux30~0_combout ),
+	.datab(\alu1|Add0~547_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~483 ),
+	.combout(\alu1|Add0~484_combout ),
+	.cout(\alu1|Add0~485 ));
+// synopsys translate_off
+defparam \alu1|Add0~484 .lut_mask = 16'h698E;
+defparam \alu1|Add0~484 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][1] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~484_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][1]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][1] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][1] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][2] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~486_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][2]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][2] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][2] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][2] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~486_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][2]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][2] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][2] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux29~0 (
+// Equation(s):
+// \reg_file1|Mux29~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][2]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][2]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][2]~q ),
+	.datac(\reg_file1|mem[4][2]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux29~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux29~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux29~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~33 (
+// Equation(s):
+// \alu1|Add0~33_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][2]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][2]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~33_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~33 .lut_mask = 16'h000E;
+defparam \alu1|Add0~33 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~548 (
+// Equation(s):
+// \alu1|Add0~548_combout  = (\alu1|Add0~33_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~33_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~548_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~548 .lut_mask = 16'h0200;
+defparam \alu1|Add0~548 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~486 (
+// Equation(s):
+// \alu1|Add0~486_combout  = (\reg_file1|Mux29~0_combout  & ((\alu1|Add0~548_combout  & (\alu1|Add0~485  & VCC)) # (!\alu1|Add0~548_combout  & (!\alu1|Add0~485 )))) # (!\reg_file1|Mux29~0_combout  & ((\alu1|Add0~548_combout  & (!\alu1|Add0~485 )) # 
+// (!\alu1|Add0~548_combout  & ((\alu1|Add0~485 ) # (GND)))))
+// \alu1|Add0~487  = CARRY((\reg_file1|Mux29~0_combout  & (!\alu1|Add0~548_combout  & !\alu1|Add0~485 )) # (!\reg_file1|Mux29~0_combout  & ((!\alu1|Add0~485 ) # (!\alu1|Add0~548_combout ))))
+
+	.dataa(\reg_file1|Mux29~0_combout ),
+	.datab(\alu1|Add0~548_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~485 ),
+	.combout(\alu1|Add0~486_combout ),
+	.cout(\alu1|Add0~487 ));
+// synopsys translate_off
+defparam \alu1|Add0~486 .lut_mask = 16'h9617;
+defparam \alu1|Add0~486 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][2] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~486_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][2]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][2] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][2] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][3] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~488_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][3]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][3] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][3] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][3] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~488_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][3]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][3] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][3] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux28~0 (
+// Equation(s):
+// \reg_file1|Mux28~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][3]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][3]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][3]~q ),
+	.datac(\reg_file1|mem[4][3]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux28~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux28~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux28~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~48 (
+// Equation(s):
+// \alu1|Add0~48_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][3]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][3]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~48_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~48 .lut_mask = 16'h000E;
+defparam \alu1|Add0~48 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~549 (
+// Equation(s):
+// \alu1|Add0~549_combout  = (\alu1|Add0~48_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~48_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~549_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~549 .lut_mask = 16'h0200;
+defparam \alu1|Add0~549 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~488 (
+// Equation(s):
+// \alu1|Add0~488_combout  = ((\reg_file1|Mux28~0_combout  $ (\alu1|Add0~549_combout  $ (!\alu1|Add0~487 )))) # (GND)
+// \alu1|Add0~489  = CARRY((\reg_file1|Mux28~0_combout  & ((\alu1|Add0~549_combout ) # (!\alu1|Add0~487 ))) # (!\reg_file1|Mux28~0_combout  & (\alu1|Add0~549_combout  & !\alu1|Add0~487 )))
+
+	.dataa(\reg_file1|Mux28~0_combout ),
+	.datab(\alu1|Add0~549_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~487 ),
+	.combout(\alu1|Add0~488_combout ),
+	.cout(\alu1|Add0~489 ));
+// synopsys translate_off
+defparam \alu1|Add0~488 .lut_mask = 16'h698E;
+defparam \alu1|Add0~488 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][3] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~488_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][3]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][3] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][3] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][4] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~490_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][4]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][4] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][4] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][4] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~490_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][4]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][4] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][4] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux27~0 (
+// Equation(s):
+// \reg_file1|Mux27~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][4]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][4]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][4]~q ),
+	.datac(\reg_file1|mem[4][4]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux27~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux27~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux27~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~63 (
+// Equation(s):
+// \alu1|Add0~63_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][4]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][4]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~63_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~63 .lut_mask = 16'h000E;
+defparam \alu1|Add0~63 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~550 (
+// Equation(s):
+// \alu1|Add0~550_combout  = (\alu1|Add0~63_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~63_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~550_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~550 .lut_mask = 16'h0200;
+defparam \alu1|Add0~550 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~490 (
+// Equation(s):
+// \alu1|Add0~490_combout  = (\reg_file1|Mux27~0_combout  & ((\alu1|Add0~550_combout  & (\alu1|Add0~489  & VCC)) # (!\alu1|Add0~550_combout  & (!\alu1|Add0~489 )))) # (!\reg_file1|Mux27~0_combout  & ((\alu1|Add0~550_combout  & (!\alu1|Add0~489 )) # 
+// (!\alu1|Add0~550_combout  & ((\alu1|Add0~489 ) # (GND)))))
+// \alu1|Add0~491  = CARRY((\reg_file1|Mux27~0_combout  & (!\alu1|Add0~550_combout  & !\alu1|Add0~489 )) # (!\reg_file1|Mux27~0_combout  & ((!\alu1|Add0~489 ) # (!\alu1|Add0~550_combout ))))
+
+	.dataa(\reg_file1|Mux27~0_combout ),
+	.datab(\alu1|Add0~550_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~489 ),
+	.combout(\alu1|Add0~490_combout ),
+	.cout(\alu1|Add0~491 ));
+// synopsys translate_off
+defparam \alu1|Add0~490 .lut_mask = 16'h9617;
+defparam \alu1|Add0~490 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][4] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~490_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][4]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][4] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][4] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][5] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~492_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][5]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][5] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][5] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][5] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~492_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][5]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][5] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][5] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux26~0 (
+// Equation(s):
+// \reg_file1|Mux26~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][5]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][5]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][5]~q ),
+	.datac(\reg_file1|mem[4][5]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux26~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux26~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux26~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~78 (
+// Equation(s):
+// \alu1|Add0~78_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][5]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][5]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~78_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~78 .lut_mask = 16'h000E;
+defparam \alu1|Add0~78 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~551 (
+// Equation(s):
+// \alu1|Add0~551_combout  = (\alu1|Add0~78_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~78_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~551_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~551 .lut_mask = 16'h0200;
+defparam \alu1|Add0~551 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~492 (
+// Equation(s):
+// \alu1|Add0~492_combout  = ((\reg_file1|Mux26~0_combout  $ (\alu1|Add0~551_combout  $ (!\alu1|Add0~491 )))) # (GND)
+// \alu1|Add0~493  = CARRY((\reg_file1|Mux26~0_combout  & ((\alu1|Add0~551_combout ) # (!\alu1|Add0~491 ))) # (!\reg_file1|Mux26~0_combout  & (\alu1|Add0~551_combout  & !\alu1|Add0~491 )))
+
+	.dataa(\reg_file1|Mux26~0_combout ),
+	.datab(\alu1|Add0~551_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~491 ),
+	.combout(\alu1|Add0~492_combout ),
+	.cout(\alu1|Add0~493 ));
+// synopsys translate_off
+defparam \alu1|Add0~492 .lut_mask = 16'h698E;
+defparam \alu1|Add0~492 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][5] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~492_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][5]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][5] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][5] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][6] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~494_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][6]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][6] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][6] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][6] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~494_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][6]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][6] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][6] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux25~0 (
+// Equation(s):
+// \reg_file1|Mux25~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][6]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][6]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][6]~q ),
+	.datac(\reg_file1|mem[4][6]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux25~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux25~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux25~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~93 (
+// Equation(s):
+// \alu1|Add0~93_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][6]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][6]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~93_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~93 .lut_mask = 16'h000E;
+defparam \alu1|Add0~93 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~552 (
+// Equation(s):
+// \alu1|Add0~552_combout  = (\alu1|Add0~93_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~93_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~552_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~552 .lut_mask = 16'h0200;
+defparam \alu1|Add0~552 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~494 (
+// Equation(s):
+// \alu1|Add0~494_combout  = (\reg_file1|Mux25~0_combout  & ((\alu1|Add0~552_combout  & (\alu1|Add0~493  & VCC)) # (!\alu1|Add0~552_combout  & (!\alu1|Add0~493 )))) # (!\reg_file1|Mux25~0_combout  & ((\alu1|Add0~552_combout  & (!\alu1|Add0~493 )) # 
+// (!\alu1|Add0~552_combout  & ((\alu1|Add0~493 ) # (GND)))))
+// \alu1|Add0~495  = CARRY((\reg_file1|Mux25~0_combout  & (!\alu1|Add0~552_combout  & !\alu1|Add0~493 )) # (!\reg_file1|Mux25~0_combout  & ((!\alu1|Add0~493 ) # (!\alu1|Add0~552_combout ))))
+
+	.dataa(\reg_file1|Mux25~0_combout ),
+	.datab(\alu1|Add0~552_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~493 ),
+	.combout(\alu1|Add0~494_combout ),
+	.cout(\alu1|Add0~495 ));
+// synopsys translate_off
+defparam \alu1|Add0~494 .lut_mask = 16'h9617;
+defparam \alu1|Add0~494 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][6] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~494_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][6]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][6] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][6] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][7] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~496_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][7]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][7] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][7] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][7] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~496_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][7]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][7] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][7] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux24~0 (
+// Equation(s):
+// \reg_file1|Mux24~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][7]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][7]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][7]~q ),
+	.datac(\reg_file1|mem[4][7]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux24~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux24~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux24~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~108 (
+// Equation(s):
+// \alu1|Add0~108_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][7]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][7]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~108_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~108 .lut_mask = 16'h000E;
+defparam \alu1|Add0~108 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~553 (
+// Equation(s):
+// \alu1|Add0~553_combout  = (\alu1|Add0~108_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~108_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~553_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~553 .lut_mask = 16'h0200;
+defparam \alu1|Add0~553 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~496 (
+// Equation(s):
+// \alu1|Add0~496_combout  = ((\reg_file1|Mux24~0_combout  $ (\alu1|Add0~553_combout  $ (!\alu1|Add0~495 )))) # (GND)
+// \alu1|Add0~497  = CARRY((\reg_file1|Mux24~0_combout  & ((\alu1|Add0~553_combout ) # (!\alu1|Add0~495 ))) # (!\reg_file1|Mux24~0_combout  & (\alu1|Add0~553_combout  & !\alu1|Add0~495 )))
+
+	.dataa(\reg_file1|Mux24~0_combout ),
+	.datab(\alu1|Add0~553_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~495 ),
+	.combout(\alu1|Add0~496_combout ),
+	.cout(\alu1|Add0~497 ));
+// synopsys translate_off
+defparam \alu1|Add0~496 .lut_mask = 16'h698E;
+defparam \alu1|Add0~496 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][7] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~496_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][7]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][7] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][7] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][8] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~498_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][8]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][8] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][8] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][8] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~498_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][8]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][8] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][8] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux23~0 (
+// Equation(s):
+// \reg_file1|Mux23~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][8]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][8]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][8]~q ),
+	.datac(\reg_file1|mem[4][8]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux23~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux23~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux23~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~123 (
+// Equation(s):
+// \alu1|Add0~123_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][8]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][8]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~123_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~123 .lut_mask = 16'h000E;
+defparam \alu1|Add0~123 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~554 (
+// Equation(s):
+// \alu1|Add0~554_combout  = (\alu1|Add0~123_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~123_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~554_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~554 .lut_mask = 16'h0200;
+defparam \alu1|Add0~554 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~498 (
+// Equation(s):
+// \alu1|Add0~498_combout  = (\reg_file1|Mux23~0_combout  & ((\alu1|Add0~554_combout  & (\alu1|Add0~497  & VCC)) # (!\alu1|Add0~554_combout  & (!\alu1|Add0~497 )))) # (!\reg_file1|Mux23~0_combout  & ((\alu1|Add0~554_combout  & (!\alu1|Add0~497 )) # 
+// (!\alu1|Add0~554_combout  & ((\alu1|Add0~497 ) # (GND)))))
+// \alu1|Add0~499  = CARRY((\reg_file1|Mux23~0_combout  & (!\alu1|Add0~554_combout  & !\alu1|Add0~497 )) # (!\reg_file1|Mux23~0_combout  & ((!\alu1|Add0~497 ) # (!\alu1|Add0~554_combout ))))
+
+	.dataa(\reg_file1|Mux23~0_combout ),
+	.datab(\alu1|Add0~554_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~497 ),
+	.combout(\alu1|Add0~498_combout ),
+	.cout(\alu1|Add0~499 ));
+// synopsys translate_off
+defparam \alu1|Add0~498 .lut_mask = 16'h9617;
+defparam \alu1|Add0~498 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][8] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~498_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][8]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][8] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][8] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][9] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~500_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][9]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][9] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][9] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][9] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~500_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][9]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][9] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][9] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux22~0 (
+// Equation(s):
+// \reg_file1|Mux22~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][9]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][9]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][9]~q ),
+	.datac(\reg_file1|mem[4][9]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux22~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux22~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux22~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~138 (
+// Equation(s):
+// \alu1|Add0~138_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][9]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][9]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~138_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~138 .lut_mask = 16'h000E;
+defparam \alu1|Add0~138 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~555 (
+// Equation(s):
+// \alu1|Add0~555_combout  = (\alu1|Add0~138_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~138_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~555_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~555 .lut_mask = 16'h0200;
+defparam \alu1|Add0~555 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~500 (
+// Equation(s):
+// \alu1|Add0~500_combout  = ((\reg_file1|Mux22~0_combout  $ (\alu1|Add0~555_combout  $ (!\alu1|Add0~499 )))) # (GND)
+// \alu1|Add0~501  = CARRY((\reg_file1|Mux22~0_combout  & ((\alu1|Add0~555_combout ) # (!\alu1|Add0~499 ))) # (!\reg_file1|Mux22~0_combout  & (\alu1|Add0~555_combout  & !\alu1|Add0~499 )))
+
+	.dataa(\reg_file1|Mux22~0_combout ),
+	.datab(\alu1|Add0~555_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~499 ),
+	.combout(\alu1|Add0~500_combout ),
+	.cout(\alu1|Add0~501 ));
+// synopsys translate_off
+defparam \alu1|Add0~500 .lut_mask = 16'h698E;
+defparam \alu1|Add0~500 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][9] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~500_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][9]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][9] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][9] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][10] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~502_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][10]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][10] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][10] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][10] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~502_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][10]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][10] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][10] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux21~0 (
+// Equation(s):
+// \reg_file1|Mux21~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][10]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][10]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][10]~q ),
+	.datac(\reg_file1|mem[4][10]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux21~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux21~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux21~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~153 (
+// Equation(s):
+// \alu1|Add0~153_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][10]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][10]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~153_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~153 .lut_mask = 16'h000E;
+defparam \alu1|Add0~153 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~556 (
+// Equation(s):
+// \alu1|Add0~556_combout  = (\alu1|Add0~153_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~153_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~556_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~556 .lut_mask = 16'h0200;
+defparam \alu1|Add0~556 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~502 (
+// Equation(s):
+// \alu1|Add0~502_combout  = (\reg_file1|Mux21~0_combout  & ((\alu1|Add0~556_combout  & (\alu1|Add0~501  & VCC)) # (!\alu1|Add0~556_combout  & (!\alu1|Add0~501 )))) # (!\reg_file1|Mux21~0_combout  & ((\alu1|Add0~556_combout  & (!\alu1|Add0~501 )) # 
+// (!\alu1|Add0~556_combout  & ((\alu1|Add0~501 ) # (GND)))))
+// \alu1|Add0~503  = CARRY((\reg_file1|Mux21~0_combout  & (!\alu1|Add0~556_combout  & !\alu1|Add0~501 )) # (!\reg_file1|Mux21~0_combout  & ((!\alu1|Add0~501 ) # (!\alu1|Add0~556_combout ))))
+
+	.dataa(\reg_file1|Mux21~0_combout ),
+	.datab(\alu1|Add0~556_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~501 ),
+	.combout(\alu1|Add0~502_combout ),
+	.cout(\alu1|Add0~503 ));
+// synopsys translate_off
+defparam \alu1|Add0~502 .lut_mask = 16'h9617;
+defparam \alu1|Add0~502 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][10] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~502_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][10]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][10] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][10] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][11] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~504_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][11]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][11] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][11] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][11] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~504_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][11]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][11] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][11] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux20~0 (
+// Equation(s):
+// \reg_file1|Mux20~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][11]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][11]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][11]~q ),
+	.datac(\reg_file1|mem[4][11]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux20~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux20~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux20~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~168 (
+// Equation(s):
+// \alu1|Add0~168_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][11]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][11]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~168_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~168 .lut_mask = 16'h000E;
+defparam \alu1|Add0~168 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~557 (
+// Equation(s):
+// \alu1|Add0~557_combout  = (\alu1|Add0~168_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~168_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~557_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~557 .lut_mask = 16'h0200;
+defparam \alu1|Add0~557 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~504 (
+// Equation(s):
+// \alu1|Add0~504_combout  = ((\reg_file1|Mux20~0_combout  $ (\alu1|Add0~557_combout  $ (!\alu1|Add0~503 )))) # (GND)
+// \alu1|Add0~505  = CARRY((\reg_file1|Mux20~0_combout  & ((\alu1|Add0~557_combout ) # (!\alu1|Add0~503 ))) # (!\reg_file1|Mux20~0_combout  & (\alu1|Add0~557_combout  & !\alu1|Add0~503 )))
+
+	.dataa(\reg_file1|Mux20~0_combout ),
+	.datab(\alu1|Add0~557_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~503 ),
+	.combout(\alu1|Add0~504_combout ),
+	.cout(\alu1|Add0~505 ));
+// synopsys translate_off
+defparam \alu1|Add0~504 .lut_mask = 16'h698E;
+defparam \alu1|Add0~504 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][11] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~504_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][11]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][11] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][11] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][12] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~506_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][12]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][12] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][12] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][12] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~506_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][12]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][12] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][12] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux19~0 (
+// Equation(s):
+// \reg_file1|Mux19~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][12]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][12]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][12]~q ),
+	.datac(\reg_file1|mem[4][12]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux19~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux19~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux19~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~183 (
+// Equation(s):
+// \alu1|Add0~183_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][12]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][12]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~183_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~183 .lut_mask = 16'h000E;
+defparam \alu1|Add0~183 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~558 (
+// Equation(s):
+// \alu1|Add0~558_combout  = (\alu1|Add0~183_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~183_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~558_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~558 .lut_mask = 16'h0200;
+defparam \alu1|Add0~558 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~506 (
+// Equation(s):
+// \alu1|Add0~506_combout  = (\reg_file1|Mux19~0_combout  & ((\alu1|Add0~558_combout  & (\alu1|Add0~505  & VCC)) # (!\alu1|Add0~558_combout  & (!\alu1|Add0~505 )))) # (!\reg_file1|Mux19~0_combout  & ((\alu1|Add0~558_combout  & (!\alu1|Add0~505 )) # 
+// (!\alu1|Add0~558_combout  & ((\alu1|Add0~505 ) # (GND)))))
+// \alu1|Add0~507  = CARRY((\reg_file1|Mux19~0_combout  & (!\alu1|Add0~558_combout  & !\alu1|Add0~505 )) # (!\reg_file1|Mux19~0_combout  & ((!\alu1|Add0~505 ) # (!\alu1|Add0~558_combout ))))
+
+	.dataa(\reg_file1|Mux19~0_combout ),
+	.datab(\alu1|Add0~558_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~505 ),
+	.combout(\alu1|Add0~506_combout ),
+	.cout(\alu1|Add0~507 ));
+// synopsys translate_off
+defparam \alu1|Add0~506 .lut_mask = 16'h9617;
+defparam \alu1|Add0~506 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][12] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~506_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][12]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][12] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][12] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][13] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~508_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][13]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][13] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][13] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][13] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~508_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][13]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][13] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][13] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux18~0 (
+// Equation(s):
+// \reg_file1|Mux18~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][13]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][13]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][13]~q ),
+	.datac(\reg_file1|mem[4][13]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux18~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux18~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux18~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~198 (
+// Equation(s):
+// \alu1|Add0~198_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][13]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][13]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~198_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~198 .lut_mask = 16'h000E;
+defparam \alu1|Add0~198 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~559 (
+// Equation(s):
+// \alu1|Add0~559_combout  = (\alu1|Add0~198_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~198_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~559_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~559 .lut_mask = 16'h0200;
+defparam \alu1|Add0~559 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~508 (
+// Equation(s):
+// \alu1|Add0~508_combout  = ((\reg_file1|Mux18~0_combout  $ (\alu1|Add0~559_combout  $ (!\alu1|Add0~507 )))) # (GND)
+// \alu1|Add0~509  = CARRY((\reg_file1|Mux18~0_combout  & ((\alu1|Add0~559_combout ) # (!\alu1|Add0~507 ))) # (!\reg_file1|Mux18~0_combout  & (\alu1|Add0~559_combout  & !\alu1|Add0~507 )))
+
+	.dataa(\reg_file1|Mux18~0_combout ),
+	.datab(\alu1|Add0~559_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~507 ),
+	.combout(\alu1|Add0~508_combout ),
+	.cout(\alu1|Add0~509 ));
+// synopsys translate_off
+defparam \alu1|Add0~508 .lut_mask = 16'h698E;
+defparam \alu1|Add0~508 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][13] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~508_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][13]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][13] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][13] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][14] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~510_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][14]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][14] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][14] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][14] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~510_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][14]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][14] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][14] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux17~0 (
+// Equation(s):
+// \reg_file1|Mux17~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][14]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][14]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][14]~q ),
+	.datac(\reg_file1|mem[4][14]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux17~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux17~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux17~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~213 (
+// Equation(s):
+// \alu1|Add0~213_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][14]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][14]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~213_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~213 .lut_mask = 16'h000E;
+defparam \alu1|Add0~213 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~560 (
+// Equation(s):
+// \alu1|Add0~560_combout  = (\alu1|Add0~213_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~213_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~560_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~560 .lut_mask = 16'h0200;
+defparam \alu1|Add0~560 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~510 (
+// Equation(s):
+// \alu1|Add0~510_combout  = (\reg_file1|Mux17~0_combout  & ((\alu1|Add0~560_combout  & (\alu1|Add0~509  & VCC)) # (!\alu1|Add0~560_combout  & (!\alu1|Add0~509 )))) # (!\reg_file1|Mux17~0_combout  & ((\alu1|Add0~560_combout  & (!\alu1|Add0~509 )) # 
+// (!\alu1|Add0~560_combout  & ((\alu1|Add0~509 ) # (GND)))))
+// \alu1|Add0~511  = CARRY((\reg_file1|Mux17~0_combout  & (!\alu1|Add0~560_combout  & !\alu1|Add0~509 )) # (!\reg_file1|Mux17~0_combout  & ((!\alu1|Add0~509 ) # (!\alu1|Add0~560_combout ))))
+
+	.dataa(\reg_file1|Mux17~0_combout ),
+	.datab(\alu1|Add0~560_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~509 ),
+	.combout(\alu1|Add0~510_combout ),
+	.cout(\alu1|Add0~511 ));
+// synopsys translate_off
+defparam \alu1|Add0~510 .lut_mask = 16'h9617;
+defparam \alu1|Add0~510 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][14] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~510_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][14]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][14] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][14] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][15] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~512_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][15]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][15] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][15] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][15] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~512_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][15]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][15] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][15] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux16~0 (
+// Equation(s):
+// \reg_file1|Mux16~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][15]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][15]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][15]~q ),
+	.datac(\reg_file1|mem[4][15]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux16~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux16~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux16~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~228 (
+// Equation(s):
+// \alu1|Add0~228_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][15]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][15]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~228_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~228 .lut_mask = 16'h000E;
+defparam \alu1|Add0~228 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~561 (
+// Equation(s):
+// \alu1|Add0~561_combout  = (\alu1|Add0~228_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~228_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~561_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~561 .lut_mask = 16'h0200;
+defparam \alu1|Add0~561 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~512 (
+// Equation(s):
+// \alu1|Add0~512_combout  = ((\reg_file1|Mux16~0_combout  $ (\alu1|Add0~561_combout  $ (!\alu1|Add0~511 )))) # (GND)
+// \alu1|Add0~513  = CARRY((\reg_file1|Mux16~0_combout  & ((\alu1|Add0~561_combout ) # (!\alu1|Add0~511 ))) # (!\reg_file1|Mux16~0_combout  & (\alu1|Add0~561_combout  & !\alu1|Add0~511 )))
+
+	.dataa(\reg_file1|Mux16~0_combout ),
+	.datab(\alu1|Add0~561_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~511 ),
+	.combout(\alu1|Add0~512_combout ),
+	.cout(\alu1|Add0~513 ));
+// synopsys translate_off
+defparam \alu1|Add0~512 .lut_mask = 16'h698E;
+defparam \alu1|Add0~512 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][15] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~512_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][15]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][15] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][15] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][16] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~514_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][16]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][16] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][16] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][16] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~514_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][16]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][16] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][16] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux15~0 (
+// Equation(s):
+// \reg_file1|Mux15~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][16]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][16]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][16]~q ),
+	.datac(\reg_file1|mem[4][16]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux15~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux15~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux15~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~243 (
+// Equation(s):
+// \alu1|Add0~243_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][16]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][16]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~243_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~243 .lut_mask = 16'h000E;
+defparam \alu1|Add0~243 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~562 (
+// Equation(s):
+// \alu1|Add0~562_combout  = (\alu1|Add0~243_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~243_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~562_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~562 .lut_mask = 16'h0200;
+defparam \alu1|Add0~562 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~514 (
+// Equation(s):
+// \alu1|Add0~514_combout  = (\reg_file1|Mux15~0_combout  & ((\alu1|Add0~562_combout  & (\alu1|Add0~513  & VCC)) # (!\alu1|Add0~562_combout  & (!\alu1|Add0~513 )))) # (!\reg_file1|Mux15~0_combout  & ((\alu1|Add0~562_combout  & (!\alu1|Add0~513 )) # 
+// (!\alu1|Add0~562_combout  & ((\alu1|Add0~513 ) # (GND)))))
+// \alu1|Add0~515  = CARRY((\reg_file1|Mux15~0_combout  & (!\alu1|Add0~562_combout  & !\alu1|Add0~513 )) # (!\reg_file1|Mux15~0_combout  & ((!\alu1|Add0~513 ) # (!\alu1|Add0~562_combout ))))
+
+	.dataa(\reg_file1|Mux15~0_combout ),
+	.datab(\alu1|Add0~562_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~513 ),
+	.combout(\alu1|Add0~514_combout ),
+	.cout(\alu1|Add0~515 ));
+// synopsys translate_off
+defparam \alu1|Add0~514 .lut_mask = 16'h9617;
+defparam \alu1|Add0~514 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][16] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~514_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][16]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][16] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][16] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][17] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~516_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][17]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][17] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][17] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][17] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~516_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][17]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][17] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][17] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux14~0 (
+// Equation(s):
+// \reg_file1|Mux14~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][17]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][17]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][17]~q ),
+	.datac(\reg_file1|mem[4][17]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux14~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux14~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux14~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~258 (
+// Equation(s):
+// \alu1|Add0~258_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][17]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][17]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~258_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~258 .lut_mask = 16'h000E;
+defparam \alu1|Add0~258 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~563 (
+// Equation(s):
+// \alu1|Add0~563_combout  = (\alu1|Add0~258_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~258_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~563_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~563 .lut_mask = 16'h0200;
+defparam \alu1|Add0~563 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~516 (
+// Equation(s):
+// \alu1|Add0~516_combout  = ((\reg_file1|Mux14~0_combout  $ (\alu1|Add0~563_combout  $ (!\alu1|Add0~515 )))) # (GND)
+// \alu1|Add0~517  = CARRY((\reg_file1|Mux14~0_combout  & ((\alu1|Add0~563_combout ) # (!\alu1|Add0~515 ))) # (!\reg_file1|Mux14~0_combout  & (\alu1|Add0~563_combout  & !\alu1|Add0~515 )))
+
+	.dataa(\reg_file1|Mux14~0_combout ),
+	.datab(\alu1|Add0~563_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~515 ),
+	.combout(\alu1|Add0~516_combout ),
+	.cout(\alu1|Add0~517 ));
+// synopsys translate_off
+defparam \alu1|Add0~516 .lut_mask = 16'h698E;
+defparam \alu1|Add0~516 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][17] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~516_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][17]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][17] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][17] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][18] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~518_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][18]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][18] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][18] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][18] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~518_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][18]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][18] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][18] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux13~0 (
+// Equation(s):
+// \reg_file1|Mux13~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][18]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][18]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][18]~q ),
+	.datac(\reg_file1|mem[4][18]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux13~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux13~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux13~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~273 (
+// Equation(s):
+// \alu1|Add0~273_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][18]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][18]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~273_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~273 .lut_mask = 16'h000E;
+defparam \alu1|Add0~273 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~564 (
+// Equation(s):
+// \alu1|Add0~564_combout  = (\alu1|Add0~273_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~273_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~564_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~564 .lut_mask = 16'h0200;
+defparam \alu1|Add0~564 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~518 (
+// Equation(s):
+// \alu1|Add0~518_combout  = (\reg_file1|Mux13~0_combout  & ((\alu1|Add0~564_combout  & (\alu1|Add0~517  & VCC)) # (!\alu1|Add0~564_combout  & (!\alu1|Add0~517 )))) # (!\reg_file1|Mux13~0_combout  & ((\alu1|Add0~564_combout  & (!\alu1|Add0~517 )) # 
+// (!\alu1|Add0~564_combout  & ((\alu1|Add0~517 ) # (GND)))))
+// \alu1|Add0~519  = CARRY((\reg_file1|Mux13~0_combout  & (!\alu1|Add0~564_combout  & !\alu1|Add0~517 )) # (!\reg_file1|Mux13~0_combout  & ((!\alu1|Add0~517 ) # (!\alu1|Add0~564_combout ))))
+
+	.dataa(\reg_file1|Mux13~0_combout ),
+	.datab(\alu1|Add0~564_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~517 ),
+	.combout(\alu1|Add0~518_combout ),
+	.cout(\alu1|Add0~519 ));
+// synopsys translate_off
+defparam \alu1|Add0~518 .lut_mask = 16'h9617;
+defparam \alu1|Add0~518 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][18] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~518_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][18]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][18] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][18] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][19] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~520_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][19]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][19] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][19] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][19] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~520_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][19]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][19] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][19] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux12~0 (
+// Equation(s):
+// \reg_file1|Mux12~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][19]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][19]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][19]~q ),
+	.datac(\reg_file1|mem[4][19]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux12~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux12~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux12~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~288 (
+// Equation(s):
+// \alu1|Add0~288_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][19]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][19]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~288_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~288 .lut_mask = 16'h000E;
+defparam \alu1|Add0~288 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~565 (
+// Equation(s):
+// \alu1|Add0~565_combout  = (\alu1|Add0~288_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~288_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~565_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~565 .lut_mask = 16'h0200;
+defparam \alu1|Add0~565 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~520 (
+// Equation(s):
+// \alu1|Add0~520_combout  = ((\reg_file1|Mux12~0_combout  $ (\alu1|Add0~565_combout  $ (!\alu1|Add0~519 )))) # (GND)
+// \alu1|Add0~521  = CARRY((\reg_file1|Mux12~0_combout  & ((\alu1|Add0~565_combout ) # (!\alu1|Add0~519 ))) # (!\reg_file1|Mux12~0_combout  & (\alu1|Add0~565_combout  & !\alu1|Add0~519 )))
+
+	.dataa(\reg_file1|Mux12~0_combout ),
+	.datab(\alu1|Add0~565_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~519 ),
+	.combout(\alu1|Add0~520_combout ),
+	.cout(\alu1|Add0~521 ));
+// synopsys translate_off
+defparam \alu1|Add0~520 .lut_mask = 16'h698E;
+defparam \alu1|Add0~520 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][19] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~520_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][19]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][19] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][19] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][20] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~522_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][20]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][20] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][20] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][20] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~522_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][20]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][20] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][20] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux11~0 (
+// Equation(s):
+// \reg_file1|Mux11~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][20]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][20]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][20]~q ),
+	.datac(\reg_file1|mem[4][20]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux11~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux11~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux11~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~303 (
+// Equation(s):
+// \alu1|Add0~303_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][20]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][20]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~303_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~303 .lut_mask = 16'h000E;
+defparam \alu1|Add0~303 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~566 (
+// Equation(s):
+// \alu1|Add0~566_combout  = (\alu1|Add0~303_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~303_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~566_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~566 .lut_mask = 16'h0200;
+defparam \alu1|Add0~566 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~522 (
+// Equation(s):
+// \alu1|Add0~522_combout  = (\reg_file1|Mux11~0_combout  & ((\alu1|Add0~566_combout  & (\alu1|Add0~521  & VCC)) # (!\alu1|Add0~566_combout  & (!\alu1|Add0~521 )))) # (!\reg_file1|Mux11~0_combout  & ((\alu1|Add0~566_combout  & (!\alu1|Add0~521 )) # 
+// (!\alu1|Add0~566_combout  & ((\alu1|Add0~521 ) # (GND)))))
+// \alu1|Add0~523  = CARRY((\reg_file1|Mux11~0_combout  & (!\alu1|Add0~566_combout  & !\alu1|Add0~521 )) # (!\reg_file1|Mux11~0_combout  & ((!\alu1|Add0~521 ) # (!\alu1|Add0~566_combout ))))
+
+	.dataa(\reg_file1|Mux11~0_combout ),
+	.datab(\alu1|Add0~566_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~521 ),
+	.combout(\alu1|Add0~522_combout ),
+	.cout(\alu1|Add0~523 ));
+// synopsys translate_off
+defparam \alu1|Add0~522 .lut_mask = 16'h9617;
+defparam \alu1|Add0~522 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][20] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~522_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][20]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][20] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][20] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][21] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~524_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][21]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][21] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][21] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][21] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~524_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][21]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][21] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][21] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux10~0 (
+// Equation(s):
+// \reg_file1|Mux10~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][21]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][21]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][21]~q ),
+	.datac(\reg_file1|mem[4][21]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux10~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux10~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux10~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~318 (
+// Equation(s):
+// \alu1|Add0~318_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][21]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][21]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~318_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~318 .lut_mask = 16'h000E;
+defparam \alu1|Add0~318 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~567 (
+// Equation(s):
+// \alu1|Add0~567_combout  = (\alu1|Add0~318_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~318_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~567_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~567 .lut_mask = 16'h0200;
+defparam \alu1|Add0~567 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~524 (
+// Equation(s):
+// \alu1|Add0~524_combout  = ((\reg_file1|Mux10~0_combout  $ (\alu1|Add0~567_combout  $ (!\alu1|Add0~523 )))) # (GND)
+// \alu1|Add0~525  = CARRY((\reg_file1|Mux10~0_combout  & ((\alu1|Add0~567_combout ) # (!\alu1|Add0~523 ))) # (!\reg_file1|Mux10~0_combout  & (\alu1|Add0~567_combout  & !\alu1|Add0~523 )))
+
+	.dataa(\reg_file1|Mux10~0_combout ),
+	.datab(\alu1|Add0~567_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~523 ),
+	.combout(\alu1|Add0~524_combout ),
+	.cout(\alu1|Add0~525 ));
+// synopsys translate_off
+defparam \alu1|Add0~524 .lut_mask = 16'h698E;
+defparam \alu1|Add0~524 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][21] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~524_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][21]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][21] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][21] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][22] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~526_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][22]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][22] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][22] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][22] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~526_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][22]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][22] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][22] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux9~0 (
+// Equation(s):
+// \reg_file1|Mux9~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][22]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][22]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][22]~q ),
+	.datac(\reg_file1|mem[4][22]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux9~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux9~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux9~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~333 (
+// Equation(s):
+// \alu1|Add0~333_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][22]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][22]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~333_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~333 .lut_mask = 16'h000E;
+defparam \alu1|Add0~333 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~568 (
+// Equation(s):
+// \alu1|Add0~568_combout  = (\alu1|Add0~333_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~333_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~568_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~568 .lut_mask = 16'h0200;
+defparam \alu1|Add0~568 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~526 (
+// Equation(s):
+// \alu1|Add0~526_combout  = (\reg_file1|Mux9~0_combout  & ((\alu1|Add0~568_combout  & (\alu1|Add0~525  & VCC)) # (!\alu1|Add0~568_combout  & (!\alu1|Add0~525 )))) # (!\reg_file1|Mux9~0_combout  & ((\alu1|Add0~568_combout  & (!\alu1|Add0~525 )) # 
+// (!\alu1|Add0~568_combout  & ((\alu1|Add0~525 ) # (GND)))))
+// \alu1|Add0~527  = CARRY((\reg_file1|Mux9~0_combout  & (!\alu1|Add0~568_combout  & !\alu1|Add0~525 )) # (!\reg_file1|Mux9~0_combout  & ((!\alu1|Add0~525 ) # (!\alu1|Add0~568_combout ))))
+
+	.dataa(\reg_file1|Mux9~0_combout ),
+	.datab(\alu1|Add0~568_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~525 ),
+	.combout(\alu1|Add0~526_combout ),
+	.cout(\alu1|Add0~527 ));
+// synopsys translate_off
+defparam \alu1|Add0~526 .lut_mask = 16'h9617;
+defparam \alu1|Add0~526 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][22] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~526_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][22]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][22] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][22] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][23] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~528_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][23]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][23] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][23] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][23] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~528_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][23]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][23] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][23] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux8~0 (
+// Equation(s):
+// \reg_file1|Mux8~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][23]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][23]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][23]~q ),
+	.datac(\reg_file1|mem[4][23]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux8~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux8~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux8~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~348 (
+// Equation(s):
+// \alu1|Add0~348_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][23]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][23]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~348_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~348 .lut_mask = 16'h000E;
+defparam \alu1|Add0~348 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~569 (
+// Equation(s):
+// \alu1|Add0~569_combout  = (\alu1|Add0~348_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~348_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~569_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~569 .lut_mask = 16'h0200;
+defparam \alu1|Add0~569 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~528 (
+// Equation(s):
+// \alu1|Add0~528_combout  = ((\reg_file1|Mux8~0_combout  $ (\alu1|Add0~569_combout  $ (!\alu1|Add0~527 )))) # (GND)
+// \alu1|Add0~529  = CARRY((\reg_file1|Mux8~0_combout  & ((\alu1|Add0~569_combout ) # (!\alu1|Add0~527 ))) # (!\reg_file1|Mux8~0_combout  & (\alu1|Add0~569_combout  & !\alu1|Add0~527 )))
+
+	.dataa(\reg_file1|Mux8~0_combout ),
+	.datab(\alu1|Add0~569_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~527 ),
+	.combout(\alu1|Add0~528_combout ),
+	.cout(\alu1|Add0~529 ));
+// synopsys translate_off
+defparam \alu1|Add0~528 .lut_mask = 16'h698E;
+defparam \alu1|Add0~528 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][23] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~528_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][23]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][23] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][23] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][24] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~530_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][24]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][24] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][24] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][24] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~530_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][24]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][24] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][24] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux7~0 (
+// Equation(s):
+// \reg_file1|Mux7~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][24]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][24]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][24]~q ),
+	.datac(\reg_file1|mem[4][24]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux7~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux7~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux7~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~363 (
+// Equation(s):
+// \alu1|Add0~363_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][24]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][24]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~363_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~363 .lut_mask = 16'h000E;
+defparam \alu1|Add0~363 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~570 (
+// Equation(s):
+// \alu1|Add0~570_combout  = (\alu1|Add0~363_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~363_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~570_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~570 .lut_mask = 16'h0200;
+defparam \alu1|Add0~570 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~530 (
+// Equation(s):
+// \alu1|Add0~530_combout  = (\reg_file1|Mux7~0_combout  & ((\alu1|Add0~570_combout  & (\alu1|Add0~529  & VCC)) # (!\alu1|Add0~570_combout  & (!\alu1|Add0~529 )))) # (!\reg_file1|Mux7~0_combout  & ((\alu1|Add0~570_combout  & (!\alu1|Add0~529 )) # 
+// (!\alu1|Add0~570_combout  & ((\alu1|Add0~529 ) # (GND)))))
+// \alu1|Add0~531  = CARRY((\reg_file1|Mux7~0_combout  & (!\alu1|Add0~570_combout  & !\alu1|Add0~529 )) # (!\reg_file1|Mux7~0_combout  & ((!\alu1|Add0~529 ) # (!\alu1|Add0~570_combout ))))
+
+	.dataa(\reg_file1|Mux7~0_combout ),
+	.datab(\alu1|Add0~570_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~529 ),
+	.combout(\alu1|Add0~530_combout ),
+	.cout(\alu1|Add0~531 ));
+// synopsys translate_off
+defparam \alu1|Add0~530 .lut_mask = 16'h9617;
+defparam \alu1|Add0~530 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][24] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~530_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][24]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][24] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][24] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][25] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~532_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][25]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][25] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][25] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][25] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~532_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][25]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][25] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][25] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux6~0 (
+// Equation(s):
+// \reg_file1|Mux6~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][25]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][25]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][25]~q ),
+	.datac(\reg_file1|mem[4][25]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux6~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux6~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux6~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~378 (
+// Equation(s):
+// \alu1|Add0~378_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][25]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][25]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~378_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~378 .lut_mask = 16'h000E;
+defparam \alu1|Add0~378 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~571 (
+// Equation(s):
+// \alu1|Add0~571_combout  = (\alu1|Add0~378_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~378_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~571_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~571 .lut_mask = 16'h0200;
+defparam \alu1|Add0~571 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~532 (
+// Equation(s):
+// \alu1|Add0~532_combout  = ((\reg_file1|Mux6~0_combout  $ (\alu1|Add0~571_combout  $ (!\alu1|Add0~531 )))) # (GND)
+// \alu1|Add0~533  = CARRY((\reg_file1|Mux6~0_combout  & ((\alu1|Add0~571_combout ) # (!\alu1|Add0~531 ))) # (!\reg_file1|Mux6~0_combout  & (\alu1|Add0~571_combout  & !\alu1|Add0~531 )))
+
+	.dataa(\reg_file1|Mux6~0_combout ),
+	.datab(\alu1|Add0~571_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~531 ),
+	.combout(\alu1|Add0~532_combout ),
+	.cout(\alu1|Add0~533 ));
+// synopsys translate_off
+defparam \alu1|Add0~532 .lut_mask = 16'h698E;
+defparam \alu1|Add0~532 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][25] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~532_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][25]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][25] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][25] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][26] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~534_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][26]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][26] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][26] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][26] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~534_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][26]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][26] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][26] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux5~0 (
+// Equation(s):
+// \reg_file1|Mux5~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][26]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][26]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][26]~q ),
+	.datac(\reg_file1|mem[4][26]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux5~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux5~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux5~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~393 (
+// Equation(s):
+// \alu1|Add0~393_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][26]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][26]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~393_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~393 .lut_mask = 16'h000E;
+defparam \alu1|Add0~393 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~572 (
+// Equation(s):
+// \alu1|Add0~572_combout  = (\alu1|Add0~393_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~393_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~572_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~572 .lut_mask = 16'h0200;
+defparam \alu1|Add0~572 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~534 (
+// Equation(s):
+// \alu1|Add0~534_combout  = (\reg_file1|Mux5~0_combout  & ((\alu1|Add0~572_combout  & (\alu1|Add0~533  & VCC)) # (!\alu1|Add0~572_combout  & (!\alu1|Add0~533 )))) # (!\reg_file1|Mux5~0_combout  & ((\alu1|Add0~572_combout  & (!\alu1|Add0~533 )) # 
+// (!\alu1|Add0~572_combout  & ((\alu1|Add0~533 ) # (GND)))))
+// \alu1|Add0~535  = CARRY((\reg_file1|Mux5~0_combout  & (!\alu1|Add0~572_combout  & !\alu1|Add0~533 )) # (!\reg_file1|Mux5~0_combout  & ((!\alu1|Add0~533 ) # (!\alu1|Add0~572_combout ))))
+
+	.dataa(\reg_file1|Mux5~0_combout ),
+	.datab(\alu1|Add0~572_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~533 ),
+	.combout(\alu1|Add0~534_combout ),
+	.cout(\alu1|Add0~535 ));
+// synopsys translate_off
+defparam \alu1|Add0~534 .lut_mask = 16'h9617;
+defparam \alu1|Add0~534 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][26] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~534_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][26]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][26] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][26] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][27] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~536_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][27]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][27] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][27] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][27] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~536_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][27]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][27] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][27] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux4~0 (
+// Equation(s):
+// \reg_file1|Mux4~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][27]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][27]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][27]~q ),
+	.datac(\reg_file1|mem[4][27]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux4~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux4~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux4~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~408 (
+// Equation(s):
+// \alu1|Add0~408_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][27]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][27]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~408_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~408 .lut_mask = 16'h000E;
+defparam \alu1|Add0~408 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~573 (
+// Equation(s):
+// \alu1|Add0~573_combout  = (\alu1|Add0~408_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~408_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~573_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~573 .lut_mask = 16'h0200;
+defparam \alu1|Add0~573 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~536 (
+// Equation(s):
+// \alu1|Add0~536_combout  = ((\reg_file1|Mux4~0_combout  $ (\alu1|Add0~573_combout  $ (!\alu1|Add0~535 )))) # (GND)
+// \alu1|Add0~537  = CARRY((\reg_file1|Mux4~0_combout  & ((\alu1|Add0~573_combout ) # (!\alu1|Add0~535 ))) # (!\reg_file1|Mux4~0_combout  & (\alu1|Add0~573_combout  & !\alu1|Add0~535 )))
+
+	.dataa(\reg_file1|Mux4~0_combout ),
+	.datab(\alu1|Add0~573_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~535 ),
+	.combout(\alu1|Add0~536_combout ),
+	.cout(\alu1|Add0~537 ));
+// synopsys translate_off
+defparam \alu1|Add0~536 .lut_mask = 16'h698E;
+defparam \alu1|Add0~536 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][27] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~536_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][27]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][27] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][27] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][28] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~538_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][28]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][28] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][28] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][28] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~538_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][28]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][28] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][28] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux3~0 (
+// Equation(s):
+// \reg_file1|Mux3~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][28]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][28]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][28]~q ),
+	.datac(\reg_file1|mem[4][28]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux3~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux3~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux3~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~423 (
+// Equation(s):
+// \alu1|Add0~423_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][28]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][28]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~423_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~423 .lut_mask = 16'h000E;
+defparam \alu1|Add0~423 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~574 (
+// Equation(s):
+// \alu1|Add0~574_combout  = (\alu1|Add0~423_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~423_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~574_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~574 .lut_mask = 16'h0200;
+defparam \alu1|Add0~574 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~538 (
+// Equation(s):
+// \alu1|Add0~538_combout  = (\reg_file1|Mux3~0_combout  & ((\alu1|Add0~574_combout  & (\alu1|Add0~537  & VCC)) # (!\alu1|Add0~574_combout  & (!\alu1|Add0~537 )))) # (!\reg_file1|Mux3~0_combout  & ((\alu1|Add0~574_combout  & (!\alu1|Add0~537 )) # 
+// (!\alu1|Add0~574_combout  & ((\alu1|Add0~537 ) # (GND)))))
+// \alu1|Add0~539  = CARRY((\reg_file1|Mux3~0_combout  & (!\alu1|Add0~574_combout  & !\alu1|Add0~537 )) # (!\reg_file1|Mux3~0_combout  & ((!\alu1|Add0~537 ) # (!\alu1|Add0~574_combout ))))
+
+	.dataa(\reg_file1|Mux3~0_combout ),
+	.datab(\alu1|Add0~574_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~537 ),
+	.combout(\alu1|Add0~538_combout ),
+	.cout(\alu1|Add0~539 ));
+// synopsys translate_off
+defparam \alu1|Add0~538 .lut_mask = 16'h9617;
+defparam \alu1|Add0~538 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][28] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~538_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][28]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][28] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][28] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][29] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~540_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][29]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][29] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][29] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][29] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~540_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][29]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][29] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][29] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux2~0 (
+// Equation(s):
+// \reg_file1|Mux2~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][29]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][29]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][29]~q ),
+	.datac(\reg_file1|mem[4][29]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux2~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux2~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux2~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~438 (
+// Equation(s):
+// \alu1|Add0~438_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][29]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][29]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~438_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~438 .lut_mask = 16'h000E;
+defparam \alu1|Add0~438 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~575 (
+// Equation(s):
+// \alu1|Add0~575_combout  = (\alu1|Add0~438_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~438_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~575_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~575 .lut_mask = 16'h0200;
+defparam \alu1|Add0~575 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~540 (
+// Equation(s):
+// \alu1|Add0~540_combout  = ((\reg_file1|Mux2~0_combout  $ (\alu1|Add0~575_combout  $ (!\alu1|Add0~539 )))) # (GND)
+// \alu1|Add0~541  = CARRY((\reg_file1|Mux2~0_combout  & ((\alu1|Add0~575_combout ) # (!\alu1|Add0~539 ))) # (!\reg_file1|Mux2~0_combout  & (\alu1|Add0~575_combout  & !\alu1|Add0~539 )))
+
+	.dataa(\reg_file1|Mux2~0_combout ),
+	.datab(\alu1|Add0~575_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~539 ),
+	.combout(\alu1|Add0~540_combout ),
+	.cout(\alu1|Add0~541 ));
+// synopsys translate_off
+defparam \alu1|Add0~540 .lut_mask = 16'h698E;
+defparam \alu1|Add0~540 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][29] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~540_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][29]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][29] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][29] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][30] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~542_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][30]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][30] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][30] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][30] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~542_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][30]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][30] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][30] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux1~0 (
+// Equation(s):
+// \reg_file1|Mux1~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][30]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][30]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][30]~q ),
+	.datac(\reg_file1|mem[4][30]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux1~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux1~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux1~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~453 (
+// Equation(s):
+// \alu1|Add0~453_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][30]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][30]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~453_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~453 .lut_mask = 16'h000E;
+defparam \alu1|Add0~453 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~576 (
+// Equation(s):
+// \alu1|Add0~576_combout  = (\alu1|Add0~453_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~453_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~576_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~576 .lut_mask = 16'h0200;
+defparam \alu1|Add0~576 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~542 (
+// Equation(s):
+// \alu1|Add0~542_combout  = (\reg_file1|Mux1~0_combout  & ((\alu1|Add0~576_combout  & (\alu1|Add0~541  & VCC)) # (!\alu1|Add0~576_combout  & (!\alu1|Add0~541 )))) # (!\reg_file1|Mux1~0_combout  & ((\alu1|Add0~576_combout  & (!\alu1|Add0~541 )) # 
+// (!\alu1|Add0~576_combout  & ((\alu1|Add0~541 ) # (GND)))))
+// \alu1|Add0~543  = CARRY((\reg_file1|Mux1~0_combout  & (!\alu1|Add0~576_combout  & !\alu1|Add0~541 )) # (!\reg_file1|Mux1~0_combout  & ((!\alu1|Add0~541 ) # (!\alu1|Add0~576_combout ))))
+
+	.dataa(\reg_file1|Mux1~0_combout ),
+	.datab(\alu1|Add0~576_combout ),
+	.datac(gnd),
+	.datad(vcc),
+	.cin(\alu1|Add0~541 ),
+	.combout(\alu1|Add0~542_combout ),
+	.cout(\alu1|Add0~543 ));
+// synopsys translate_off
+defparam \alu1|Add0~542 .lut_mask = 16'h9617;
+defparam \alu1|Add0~542 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][30] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~542_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][30]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][30] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][30] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[5][31] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~544_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~1_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[5][31]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[5][31] .is_wysiwyg = "true";
+defparam \reg_file1|mem[5][31] .power_up = "low";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[4][31] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~544_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~2_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[4][31]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[4][31] .is_wysiwyg = "true";
+defparam \reg_file1|mem[4][31] .power_up = "low";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \reg_file1|Mux0~0 (
+// Equation(s):
+// \reg_file1|Mux0~0_combout  = (\imem1|mem~3_combout  & ((\imem1|mem~1_combout  & (\reg_file1|mem[5][31]~q )) # (!\imem1|mem~1_combout  & ((\reg_file1|mem[4][31]~q )))))
+
+	.dataa(\imem1|mem~3_combout ),
+	.datab(\reg_file1|mem[5][31]~q ),
+	.datac(\reg_file1|mem[4][31]~q ),
+	.datad(\imem1|mem~1_combout ),
+	.cin(gnd),
+	.combout(\reg_file1|Mux0~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \reg_file1|Mux0~0 .lut_mask = 16'h88A0;
+defparam \reg_file1|Mux0~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~468 (
+// Equation(s):
+// \alu1|Add0~468_combout  = (!\pc1|pc_out [7] & (!\pc1|pc_out [6] & ((\reg_file1|mem[4][31]~q ) # (\pc1|pc_out [2]))))
+
+	.dataa(\reg_file1|mem[4][31]~q ),
+	.datab(\pc1|pc_out [2]),
+	.datac(\pc1|pc_out [7]),
+	.datad(\pc1|pc_out [6]),
+	.cin(gnd),
+	.combout(\alu1|Add0~468_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~468 .lut_mask = 16'h000E;
+defparam \alu1|Add0~468 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~577 (
+// Equation(s):
+// \alu1|Add0~577_combout  = (\alu1|Add0~468_combout  & (!\pc1|pc_out [5] & (!\pc1|pc_out [4] & \pc1|pc_out [3])))
+
+	.dataa(\alu1|Add0~468_combout ),
+	.datab(\pc1|pc_out [5]),
+	.datac(\pc1|pc_out [4]),
+	.datad(\pc1|pc_out [3]),
+	.cin(gnd),
+	.combout(\alu1|Add0~577_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~577 .lut_mask = 16'h0200;
+defparam \alu1|Add0~577 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+fiftyfivenm_lcell_comb \alu1|Add0~544 (
+// Equation(s):
+// \alu1|Add0~544_combout  = \reg_file1|Mux0~0_combout  $ (\alu1|Add0~577_combout  $ (!\alu1|Add0~543 ))
+
+	.dataa(\reg_file1|Mux0~0_combout ),
+	.datab(\alu1|Add0~577_combout ),
+	.datac(gnd),
+	.datad(gnd),
+	.cin(\alu1|Add0~543 ),
+	.combout(\alu1|Add0~544_combout ),
+	.cout());
+// synopsys translate_off
+defparam \alu1|Add0~544 .lut_mask = 16'h6969;
+defparam \alu1|Add0~544 .sum_lutc_input = "cin";
+// synopsys translate_on
+
+dffeas \reg_file1|mem[10][31] (
+	.clk(\clk~input_o ),
+	.d(\alu1|Add0~544_combout ),
+	.asdata(vcc),
+	.clrn(vcc),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(gnd),
+	.ena(\reg_file1|Decoder0~0_combout ),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\reg_file1|mem[10][31]~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \reg_file1|mem[10][31] .is_wysiwyg = "true";
+defparam \reg_file1|mem[10][31] .power_up = "low";
+// synopsys translate_on
+
+assign test[0] = \test[0]~output_o ;
+
+assign test[1] = \test[1]~output_o ;
+
+assign test[2] = \test[2]~output_o ;
+
+assign test[3] = \test[3]~output_o ;
+
+assign test[4] = \test[4]~output_o ;
+
+assign test[5] = \test[5]~output_o ;
+
+assign test[6] = \test[6]~output_o ;
+
+assign test[7] = \test[7]~output_o ;
+
+assign test[8] = \test[8]~output_o ;
+
+assign test[9] = \test[9]~output_o ;
+
+assign test[10] = \test[10]~output_o ;
+
+assign test[11] = \test[11]~output_o ;
+
+assign test[12] = \test[12]~output_o ;
+
+assign test[13] = \test[13]~output_o ;
+
+assign test[14] = \test[14]~output_o ;
+
+assign test[15] = \test[15]~output_o ;
+
+assign test[16] = \test[16]~output_o ;
+
+assign test[17] = \test[17]~output_o ;
+
+assign test[18] = \test[18]~output_o ;
+
+assign test[19] = \test[19]~output_o ;
+
+assign test[20] = \test[20]~output_o ;
+
+assign test[21] = \test[21]~output_o ;
+
+assign test[22] = \test[22]~output_o ;
+
+assign test[23] = \test[23]~output_o ;
+
+assign test[24] = \test[24]~output_o ;
+
+assign test[25] = \test[25]~output_o ;
+
+assign test[26] = \test[26]~output_o ;
+
+assign test[27] = \test[27]~output_o ;
+
+assign test[28] = \test[28]~output_o ;
+
+assign test[29] = \test[29]~output_o ;
+
+assign test[30] = \test[30]~output_o ;
+
+assign test[31] = \test[31]~output_o ;
+
+endmodule

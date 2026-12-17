@@ -1,0 +1,30 @@
+# Quartus generated directories
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+qdb/
+
+# Quartus generated files
+*.qws
+*.bak
+*.rpt
+*.summary
+*.done
+*.smsg
+*.jdi
+*.sof
+*.pof
+
+# Questa / ModelSim
+work/
+rtl_work/
+gate_work/
+transcript
+*.wlf
+*.vstf
+vsim_stacktrace.vstf
+
+# Operating system
+Thumbs.db
+.DS_Store
