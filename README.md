@@ -58,7 +58,7 @@ counter.
 
 All 86 directed simulation checks passed with zero failures.
 
-[Verification Report](Reports/RV32I_Verification_Summary.pdf)
+[Verification Report](.Reports/RV32I_Verification_Summary.pdf)
 
 ## Datapath
 
