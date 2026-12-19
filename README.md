@@ -26,6 +26,40 @@ A 32-bit single-cycle processor written in SystemVerilog. The core implements 37
 
 The core omits `FENCE`, `ECALL` and `EBREAK`.
 
+## Verification
+
+The processor was verified using directed, self-checking
+SystemVerilog testbenches in Questa Altera FPGA Starter
+Edition (2025.2), alongside static RTL analysis using
+Verilator (5.032).
+
+Verification was performed at both the component and
+processor levels:
+
+| Component | Verification method | Result |
+|---|---|---|
+| ALU | Directed unit testing | 41/41 passed |
+| Register file | Directed unit testing | 38/38 passed |
+| Processor | Program-based integration testing | 7/7 passed |
+| RTL linting | Verilator static analysis | PASS |
+
+The ALU testbench checks all implemented operations,
+including arithmetic boundary cases, signed and unsigned
+comparisons, shift amounts, and zero flag behaviour.
+
+The register file testbench verifies register addressing,
+dual-port asynchronous reads, synchronous writes,
+write-enable behaviour, and the architectural zero register.
+
+The processor-level testbench executes the Sieve of
+Eratosthenes and automatically verifies the resulting
+register values, data memory contents, and final program
+counter.
+
+All 86 directed simulation checks passed with zero failures.
+
+[Verification Report](RV32I_Verification_Summary.pdf)
+
 ## Datapath
 
 [View the processor datapath diagram](Datapath_Figure.pdf).
