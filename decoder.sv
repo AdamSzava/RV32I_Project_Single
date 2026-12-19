@@ -14,7 +14,7 @@ module decoder(
 		rd = 5'b0;
 		rs = 5'b0;
 		rt = 5'b0;
-		funct3 = 7'b0;
+		funct3 = 3'b0;
 		imm = 32'b0;
 		
 		
@@ -53,15 +53,12 @@ module decoder(
 				rt = inst[24:20];
 				imm = {{20{inst[31]}}, inst[7], inst[30:25], inst[11:8], 1'b0};
 			end
-			
 			// U type 55
 			7'd55, 7'd23	:	begin
 				op = inst[6:0];
 				rd = inst[11:7];
 				imm = {inst[31:12], 12'b0};
-				
 			end
-			
 			// J type
 			7'd111	:	begin
 				op = inst[6:0];

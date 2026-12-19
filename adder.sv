@@ -1,8 +1,6 @@
 module adder(
-	input logic[31:0] pc,b,
-	output logic[31:0] pc_next
+	input logic[31:0] a,b,
+	output logic[31:0] out
 );
-
-	assign pc_next = pc+b;
-	
+	assign out = a+b;
 endmodule

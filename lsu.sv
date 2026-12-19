@@ -1,35 +1,38 @@
 module lsu(
-    // Datapath inputs
-    input logic [31:0] addr,
+	/* 
+		The purpose of this unit is to stand between the data memory and the datapath, and handle
+		the loads and stores, mainly those of size smaller than a word.
+	*/
+	
+    // Data signals coming in from the data path
+    input logic [1:0] byte_offset,
     input logic [31:0] rt_data,
     input logic [31:0] mem_read_data,
 
-    // Control inputs
+    // Control signals coming in from the control unit
     // access_size: 00 = word, 01 = halfword, 10 = byte
     input logic [1:0] access_size,
     input logic unsigned_load,
     input logic load_en, store_en,
 
-    // Datapath outputs
+    // Data signals going out to the data memory
     output logic [31:0] load_data,
     output logic [31:0] mem_write_data,
 
-    // Memory control outputs
+    // Control signals going out to the data memory
     output logic [3:0] byte_wen,
     output logic misaligned
 );
 
-    logic [31:0] shifted_data;
+    logic [15:0] shifted_data;
     logic [4:0] shift_amount;
 
 
-    // Calculate how many bits to shift
-    // Possible values: 0, 8, 16, 24
-    assign shift_amount = {addr[1:0], 3'b000};
+    assign shift_amount = {byte_offset, 3'b000};
 
 
     // Shift requested memory data into the lower bits
-    assign shifted_data = mem_read_data >> shift_amount;
+    assign shifted_data = 16'(mem_read_data >> shift_amount);
 
 
     // Shift store data into the appropriate byte lanes
@@ -42,8 +45,8 @@ module lsu(
 
         if (load_en || store_en) begin
             case (access_size)
-                2'b00: misaligned = (addr[1:0] != 2'b00);
-                2'b01: misaligned = addr[0];
+                2'b00: misaligned = (byte_offset != 2'b00);
+                2'b01: misaligned = byte_offset[0];
                 2'b10: misaligned = 1'b0;
                 default: misaligned = 1'b0;
             endcase
@@ -94,10 +97,10 @@ module lsu(
                 2'b00: byte_wen = 4'b1111;
 
                 // SH
-                2'b01: byte_wen = 4'b0011 << addr[1:0];
+                2'b01: byte_wen = 4'b0011 << byte_offset;
 
                 // SB
-                2'b10: byte_wen = 4'b0001 << addr[1:0];
+                2'b10: byte_wen = 4'b0001 << byte_offset;
 
                 default: byte_wen = 4'b0000;
             endcase

@@ -1,0 +1,246 @@
+# Reading pref.tcl
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# do RV32I_Project_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Questa Altera Starter FPGA Edition-64 vmap 2025.2 Lib Mapping Utility 2025.05 May 31 2025
+# vmap work rtl_work 
+# ** Note: (vmap-220) 'd:/qpl/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# Copying d:/qpl/questa_fse/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -sv -work work +incdir+C:/Users/Adam/Quartus/RV32I_Project {C:/Users/Adam/Quartus/RV32I_Project/mux2.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 20:38:57 on Dec 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Adam/Quartus/RV32I_Project" C:/Users/Adam/Quartus/RV32I_Project/mux2.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module mux2
+# 
+# Top level modules:
+# 	mux2
+# End time: 20:38:57 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Adam/Quartus/RV32I_Project {C:/Users/Adam/Quartus/RV32I_Project/pc.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 20:38:57 on Dec 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Adam/Quartus/RV32I_Project" C:/Users/Adam/Quartus/RV32I_Project/pc.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module pc
+# 
+# Top level modules:
+# 	pc
+# End time: 20:38:57 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Adam/Quartus/RV32I_Project {C:/Users/Adam/Quartus/RV32I_Project/alu.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 20:38:58 on Dec 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Adam/Quartus/RV32I_Project" C:/Users/Adam/Quartus/RV32I_Project/alu.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module alu
+# 
+# Top level modules:
+# 	alu
+# End time: 20:38:58 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Adam/Quartus/RV32I_Project {C:/Users/Adam/Quartus/RV32I_Project/imem.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 20:38:58 on Dec 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Adam/Quartus/RV32I_Project" C:/Users/Adam/Quartus/RV32I_Project/imem.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module imem
+# 
+# Top level modules:
+# 	imem
+# End time: 20:38:58 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Adam/Quartus/RV32I_Project {C:/Users/Adam/Quartus/RV32I_Project/dmem.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 20:38:58 on Dec 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Adam/Quartus/RV32I_Project" C:/Users/Adam/Quartus/RV32I_Project/dmem.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module dmem
+# 
+# Top level modules:
+# 	dmem
+# End time: 20:38:58 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Adam/Quartus/RV32I_Project {C:/Users/Adam/Quartus/RV32I_Project/decoder.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 20:38:58 on Dec 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Adam/Quartus/RV32I_Project" C:/Users/Adam/Quartus/RV32I_Project/decoder.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module decoder
+# 
+# Top level modules:
+# 	decoder
+# End time: 20:38:58 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Adam/Quartus/RV32I_Project {C:/Users/Adam/Quartus/RV32I_Project/single_cycle_cpu.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 20:38:58 on Dec 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Adam/Quartus/RV32I_Project" C:/Users/Adam/Quartus/RV32I_Project/single_cycle_cpu.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module single_cycle_cpu
+# 
+# Top level modules:
+# 	single_cycle_cpu
+# End time: 20:38:58 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Adam/Quartus/RV32I_Project {C:/Users/Adam/Quartus/RV32I_Project/adder.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 20:38:58 on Dec 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Adam/Quartus/RV32I_Project" C:/Users/Adam/Quartus/RV32I_Project/adder.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module adder
+# 
+# Top level modules:
+# 	adder
+# End time: 20:38:58 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Adam/Quartus/RV32I_Project {C:/Users/Adam/Quartus/RV32I_Project/reg_file.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 20:38:59 on Dec 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Adam/Quartus/RV32I_Project" C:/Users/Adam/Quartus/RV32I_Project/reg_file.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module reg_file
+# 
+# Top level modules:
+# 	reg_file
+# End time: 20:38:59 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Adam/Quartus/RV32I_Project {C:/Users/Adam/Quartus/RV32I_Project/control.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 20:38:59 on Dec 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Adam/Quartus/RV32I_Project" C:/Users/Adam/Quartus/RV32I_Project/control.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module control
+# 
+# Top level modules:
+# 	control
+# End time: 20:38:59 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Adam/Quartus/RV32I_Project {C:/Users/Adam/Quartus/RV32I_Project/branch_logic.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 20:38:59 on Dec 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Adam/Quartus/RV32I_Project" C:/Users/Adam/Quartus/RV32I_Project/branch_logic.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module branch_logic
+# 
+# Top level modules:
+# 	branch_logic
+# End time: 20:38:59 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Adam/Quartus/RV32I_Project {C:/Users/Adam/Quartus/RV32I_Project/mux4.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 20:38:59 on Dec 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Adam/Quartus/RV32I_Project" C:/Users/Adam/Quartus/RV32I_Project/mux4.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module mux4
+# 
+# Top level modules:
+# 	mux4
+# End time: 20:38:59 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/Adam/Quartus/RV32I_Project {C:/Users/Adam/Quartus/RV32I_Project/lsu.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 20:38:59 on Dec 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Adam/Quartus/RV32I_Project" C:/Users/Adam/Quartus/RV32I_Project/lsu.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module lsu
+# 
+# Top level modules:
+# 	lsu
+# End time: 20:38:59 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -sv -work work +incdir+C:/Users/Adam/Quartus/RV32I_Project {C:/Users/Adam/Quartus/RV32I_Project/alu_tb.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 20:39:00 on Dec 18,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/Adam/Quartus/RV32I_Project" C:/Users/Adam/Quartus/RV32I_Project/alu_tb.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module alu_tb
+# 
+# Top level modules:
+# 	alu_tb
+# End time: 20:39:00 on Dec 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L fiftyfivenm_ver -L rtl_work -L work -voptargs="+acc"  alu_tb
+# ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L fiftyfivenm_ver -L rtl_work -L work -voptargs=""+acc"" alu_tb 
+# Start time: 20:39:00 on Dec 18,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.alu_tb(fast)
+# Loading work.alu(fast)
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+# PASS op=0 a=00000001 b=00000002 result=00000003 zero=0
+# PASS op=0 a=ffffffff b=00000001 result=00000000 zero=1
+# PASS op=0 a=7fffffff b=00000001 result=80000000 zero=0
+# PASS op=1 a=00000005 b=00000003 result=00000002 zero=0
+# PASS op=1 a=00000000 b=00000001 result=ffffffff zero=0
+# PASS op=1 a=12345678 b=12345678 result=00000000 zero=1
+# PASS op=1 a=80000000 b=00000001 result=7fffffff zero=0
+# PASS op=2 a=00000001 b=00000003 result=00000008 zero=0
+# PASS op=2 a=12345678 b=00000000 result=12345678 zero=0
+# PASS op=2 a=00000001 b=0000001f result=80000000 zero=0
+# PASS op=2 a=12345678 b=00000020 result=12345678 zero=0
+# PASS op=2 a=00000001 b=0000003f result=80000000 zero=0
+# PASS op=3 a=ffffffff b=00000001 result=00000001 zero=0
+# PASS op=3 a=00000001 b=ffffffff result=00000000 zero=1
+# PASS op=3 a=80000000 b=7fffffff result=00000001 zero=0
+# PASS op=3 a=00000005 b=00000005 result=00000000 zero=1
+# PASS op=4 a=ffffffff b=00000001 result=00000000 zero=1
+# PASS op=4 a=00000001 b=ffffffff result=00000001 zero=0
+# PASS op=4 a=80000000 b=7fffffff result=00000000 zero=1
+# PASS op=4 a=00000005 b=00000005 result=00000000 zero=1
+# PASS op=5 a=aaaaaaaa b=55555555 result=ffffffff zero=0
+# PASS op=5 a=12345678 b=12345678 result=00000000 zero=1
+# PASS op=6 a=80000000 b=00000001 result=40000000 zero=0
+# PASS op=6 a=ffffffff b=0000001f result=00000001 zero=0
+# PASS op=6 a=80000000 b=00000020 result=80000000 zero=0
+# PASS op=6 a=80000000 b=0000003f result=00000001 zero=0
+# PASS op=7 a=80000000 b=00000001 result=c0000000 zero=0
+# PASS op=7 a=80000000 b=0000001f result=ffffffff zero=0
+# PASS op=7 a=80000000 b=00000020 result=80000000 zero=0
+# PASS op=7 a=80000000 b=0000003f result=ffffffff zero=0
+# PASS op=7 a=7fffffff b=00000001 result=3fffffff zero=0
+# PASS op=8 a=aaaaaaaa b=55555555 result=ffffffff zero=0
+# PASS op=8 a=00000000 b=00000000 result=00000000 zero=1
+# PASS op=9 a=aaaaaaaa b=55555555 result=00000000 zero=1
+# PASS op=9 a=12345678 b=ffffffff result=12345678 zero=0
+# PASS op=10 a=ffffffff b=12345678 result=00000000 zero=1
+# PASS op=11 a=ffffffff b=12345678 result=00000000 zero=1
+# PASS op=12 a=ffffffff b=12345678 result=00000000 zero=1
+# PASS op=13 a=ffffffff b=12345678 result=00000000 zero=1
+# PASS op=14 a=ffffffff b=12345678 result=00000000 zero=1
+# PASS op=15 a=ffffffff b=12345678 result=00000000 zero=1
+# ALU TEST SUMMARY: 41 tests, 0 errors
+# ** Note: $stop    : C:/Users/Adam/Quartus/RV32I_Project/alu_tb.sv(115)
+#    Time: 410 ns  Iteration: 0  Instance: /alu_tb
+# Break in Module alu_tb at C:/Users/Adam/Quartus/RV32I_Project/alu_tb.sv line 115

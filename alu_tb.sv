@@ -38,7 +38,7 @@ module alu_tb; // note that the tb has no i/o
         a = operand_a;
         b = operand_b;
 
-        #10; // Let combinational outputs settle.
+        #10; // Let combinational outputs settle
         expected_zero = (expected == 32'b0);
         tests++;
 
@@ -57,7 +57,7 @@ module alu_tb; // note that the tb has no i/o
         tests = 0;
         errors = 0;
 
-        // Addition and subtraction: wraparound and zero.
+        // Addition and subtraction: wraparound and zero
         check_alu(ADD,  32'h00000001, 32'h00000002, 32'h00000003);
         check_alu(ADD,  32'hFFFFFFFF, 32'h00000001, 32'h00000000);
         check_alu(ADD,  32'h7FFFFFFF, 32'h00000001, 32'h80000000);
@@ -66,14 +66,14 @@ module alu_tb; // note that the tb has no i/o
         check_alu(SUB,  32'h12345678, 32'h12345678, 32'h00000000);
         check_alu(SUB,  32'h80000000, 32'h00000001, 32'h7FFFFFFF);
 
-        // Left shifts: shift amounts 0, 31, 32, and 63.
+        // Left shifts: shift amounts 0, 31, 32, and 63
         check_alu(SLL,  32'h00000001, 32'h00000003, 32'h00000008);
         check_alu(SLL,  32'h12345678, 32'h00000000, 32'h12345678);
         check_alu(SLL,  32'h00000001, 32'h0000001F, 32'h80000000);
         check_alu(SLL,  32'h12345678, 32'h00000020, 32'h12345678);
         check_alu(SLL,  32'h00000001, 32'h0000003F, 32'h80000000);
 
-        // Signed and unsigned comparisons, including signed extremes.
+        // Signed and unsigned comparisons, including signed extremes
         check_alu(SLT,  32'hFFFFFFFF, 32'h00000001, 32'h00000001);
         check_alu(SLT,  32'h00000001, 32'hFFFFFFFF, 32'h00000000);
         check_alu(SLT,  32'h80000000, 32'h7FFFFFFF, 32'h00000001);
@@ -83,11 +83,11 @@ module alu_tb; // note that the tb has no i/o
         check_alu(SLTU, 32'h80000000, 32'h7FFFFFFF, 32'h00000000);
         check_alu(SLTU, 32'h00000005, 32'h00000005, 32'h00000000);
 
-        // XOR.
+        // XOR
         check_alu(XOR_, 32'hAAAAAAAA, 32'h55555555, 32'hFFFFFFFF);
         check_alu(XOR_, 32'h12345678, 32'h12345678, 32'h00000000);
 
-        // Logical and arithmetic right shifts.
+        // Logical and arithmetic right shifts
         check_alu(SRL,  32'h80000000, 32'h00000001, 32'h40000000);
         check_alu(SRL,  32'hFFFFFFFF, 32'h0000001F, 32'h00000001);
         check_alu(SRL,  32'h80000000, 32'h00000020, 32'h80000000);
@@ -98,13 +98,13 @@ module alu_tb; // note that the tb has no i/o
         check_alu(SRA,  32'h80000000, 32'h0000003F, 32'hFFFFFFFF);
         check_alu(SRA,  32'h7FFFFFFF, 32'h00000001, 32'h3FFFFFFF);
 
-        // OR and AND.
+        // OR and AND
         check_alu(OR_,  32'hAAAAAAAA, 32'h55555555, 32'hFFFFFFFF);
         check_alu(OR_,  32'h00000000, 32'h00000000, 32'h00000000);
         check_alu(AND_, 32'hAAAAAAAA, 32'h55555555, 32'h00000000);
         check_alu(AND_, 32'h12345678, 32'hFFFFFFFF, 32'h12345678);
 
-        // Your ALU's specified default behaviour for unused encodings.
+        // The ALU's behaviour for unused encodings
         for (int op = 10; op < 16; op++)
             check_alu(op[3:0], 32'hFFFFFFFF, 32'h12345678, 32'h00000000);
 

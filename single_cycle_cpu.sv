@@ -28,7 +28,7 @@ module single_cycle_cpu(
 	logic[4:0] rd, rs, rt;
 	logic[6:0] op, funct7;
 	logic[2:0] funct3;
-	logic[31:0] rs_out, rt_out, imm, mux_to_reg;
+	logic[31:0] imm, mux_to_reg;
 	
 	//alu
 	logic[31:0] a,b, result, mux_to_alu;
@@ -55,9 +55,6 @@ module single_cycle_cpu(
 	control control1(
 		.op(op),
 		.funct7(funct7),
-		.rd(rd),
-		.rs(rs),
-		.rt(rt),
 		.funct3(funct3),
 		.reg_file_wen(reg_file_wen),
 		.alu_op(alu_op),
@@ -73,11 +70,9 @@ module single_cycle_cpu(
 		.unsigned_load(ctrl_unsigned_load)
 	);
 	
-	assign lsu_load_en = reg_file_wen && (ctrl_reg_data_in_mux == 2'b01);
-	
 	adder adder1(
-		.pc(jalr_mux_to_adder),
-		.pc_next(pc_adder_out),
+		.a(jalr_mux_to_adder),
+		.out(pc_adder_out),
 		.b(mux_to_adder)
 	);
 	
@@ -154,8 +149,10 @@ module single_cycle_cpu(
 		 .data_out(dmem_out)
 	);
 		
+	assign lsu_load_en = reg_file_wen && (ctrl_reg_data_in_mux == 2'b01);	
+	
 	lsu lsu1(
-		 .addr(result),
+		 .byte_offset(result[1:0]),
 		 .rt_data(b),
 		 .mem_read_data(dmem_out),
 

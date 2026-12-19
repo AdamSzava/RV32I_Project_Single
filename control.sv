@@ -1,6 +1,5 @@
 module control(
 	input logic[6:0] op, funct7,
-	input logic[4:0] rd, rs, rt,
 	input logic[2:0] funct3,
 	output logic reg_file_wen, mux_to_alu, dmem_wen, branching, branch_on_zero, jalr_mux, jalr_signal,
 	output logic auipc_signal,
@@ -12,6 +11,7 @@ module control(
 
 
 	always_comb begin
+		// set defaults for all output signals
 		reg_file_wen = 1'b0;
 		alu_op = 4'b0;
 		mux_to_alu = 1'b0;
@@ -27,11 +27,9 @@ module control(
 		
 		
 		case(op)
-			//op
 			// R - type
 			7'd51	:	begin
 				case(funct7)
-					//funct7
 					7'b0	:	begin
 						case(funct3)
 							3'b000	:	{reg_file_wen, alu_op} = {1'b1,4'b0000};
@@ -45,7 +43,6 @@ module control(
 							default : ;
 						endcase
 					end
-					//funct7
 					7'b0100000	:	begin
 						case(funct3)
 							3'b000	:	{reg_file_wen, alu_op} = {1'b1,4'b0001};
@@ -111,7 +108,6 @@ module control(
 			7'd103	:	begin
 					{reg_data_in_mux, jalr_signal, jalr_mux, reg_file_wen} = {2'b10, 1'b1, 1'b1, 1'b1};
 			end
-			
 			// S type
 			7'd35	:	begin
 				case(funct3)
